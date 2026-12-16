@@ -1,0 +1,13 @@
+{
+  "family": "kettlebell",
+  "category": "Kettlebell",
+  "rooms": ["training"],
+  "heroGear": true,
+  "variants": [
+    { "v": 0, "name": "8 kg Kettlebell", "parts": ["body", "trim", "steel", "rubber"] },
+    { "v": 1, "name": "12 kg Kettlebell", "parts": ["body", "trim", "steel", "rubber"] },
+    { "v": 2, "name": "16 kg Kettlebell", "parts": ["body", "trim", "steel", "rubber"] },
+    { "v": 3, "name": "20 kg Kettlebell", "parts": ["body", "trim", "steel", "rubber"] },
+    { "v": 4, "name": "24 kg Kettlebell", "parts": ["body", "trim", "steel", "rubber"] }
+  ]
+}

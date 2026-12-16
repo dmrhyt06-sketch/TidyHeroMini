@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d423e41d99c20c04ab324872ba5ed66e, type: 3}
+  m_Name: suitpart_proto_helmet
+  m_EditorClassIdentifier: TidyHero.Runtime::TidyHero.Tidy.TidyItemDefinition
+  itemId: suitpart_proto_helmet
+  displayName: Prototype Helmet
+  owner: 0
+  description: 
+  category: 
+  family: 
+  rooms: []
+  heroGear: 1
+  meshes:
+  - {fileID: 4300000, guid: 6a6558b8582029a48ba9c73be2900fc9, type: 2}
+  - {fileID: 4300000, guid: 9fd6d0e8cd2111c4ba48c9dec1f6d587, type: 2}
+  - {fileID: 4300000, guid: df3620f2a3036e948b2c76a9e88a9a23, type: 2}
+  - {fileID: 4300000, guid: 84f2c3f74c4539343bd0392f807a9e23, type: 2}
+  materials:
+  - {fileID: 2100000, guid: f9313db618c0682438694cd5cab6b5a6, type: 2}
+  - {fileID: 2100000, guid: a381393443809914899c5ab47cc7fd0d, type: 2}
+  - {fileID: 2100000, guid: ba7e422703106ca46bd26a494aa58ec2, type: 2}
+  - {fileID: 2100000, guid: 43cfa7777feda8247a83ec27a5f19a7d, type: 2}
+  bounds:
+    m_Center: {x: 0, y: 0.14109999, z: 0}
+    m_Extent: {x: 0.13375, y: 0.14109999, z: 0.14387281}

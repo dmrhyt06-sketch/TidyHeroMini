@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d423e41d99c20c04ab324872ba5ed66e, type: 3}
+  m_Name: polearm_2_tide
+  m_EditorClassIdentifier: TidyHero.Runtime::TidyHero.Tidy.TidyItemDefinition
+  itemId: polearm_2_tide
+  displayName: Crescent Glaive
+  owner: 2
+  description: 
+  category: Spear
+  family: polearm
+  rooms:
+  - armory
+  heroGear: 1
+  meshes:
+  - {fileID: -8670151273213183110, guid: 9fe688be6ac11a9439f84d5b83b78bdf, type: 3}
+  - {fileID: -8670151273213183110, guid: 635d8b23675f51c4f823365653b98bd9, type: 3}
+  - {fileID: -8670151273213183110, guid: 5ce7226cc9f81da47b46b8568ad0251d, type: 3}
+  - {fileID: -8670151273213183110, guid: efed2dd056a78064b871f352d606ec7e, type: 3}
+  - {fileID: -8670151273213183110, guid: 10ebc8a5863781640b424cab2a1b60ec, type: 3}
+  - {fileID: -8670151273213183110, guid: 2eedde660820e964a902233ea292c7bf, type: 3}
+  - {fileID: -8670151273213183110, guid: 7d8511ec6205d34459d35893e0743b2c, type: 3}
+  materials:
+  - {fileID: 2100000, guid: eabb7a763d1a3594dbb5237a5af1e1d8, type: 2}
+  - {fileID: 2100000, guid: eabb7a763d1a3594dbb5237a5af1e1d8, type: 2}
+  - {fileID: 2100000, guid: ba7e422703106ca46bd26a494aa58ec2, type: 2}
+  - {fileID: 2100000, guid: ba7e422703106ca46bd26a494aa58ec2, type: 2}
+  - {fileID: 2100000, guid: 1a189999c9e5723458285c520d1b1719, type: 2}
+  - {fileID: 2100000, guid: cec39e7a41f98a04f8ad5bca87204ffb, type: 2}
+  - {fileID: 2100000, guid: 99a0c8ecd01d89d4e857b5f702cbe265, type: 2}
+  bounds:
+    m_Center: {x: -0.00012493134, y: 0.0182, z: 0.009258356}
+    m_Extent: {x: 0.77557504, y: 0.01840804, z: 0.042065054}

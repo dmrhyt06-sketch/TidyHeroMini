@@ -1,0 +1,15 @@
+{
+  "family": "towel_folded",
+  "category": "Havlu",
+  "rooms": ["wc", "training"],
+  "heroGear": false,
+  "variants": [
+    { "v": 0, "name": "Katlanmış Banyo Havlusu", "parts": ["body", "trim"] },
+    { "v": 1, "name": "Rulo El Havlusu", "parts": ["body", "trim"] },
+    { "v": 2, "name": "Lif Havlu Yığını", "parts": ["body", "trim"] },
+    { "v": 3, "name": "Çizgili Havlu", "parts": ["body", "trim"] },
+    { "v": 4, "name": "Rulo Yoga Havlusu", "parts": ["body", "trim"] },
+    { "v": 5, "name": "Havlu Rulo Piramidi", "parts": ["body", "trim"] },
+    { "v": 6, "name": "Askılı El Havlusu", "parts": ["body", "trim"] }
+  ]
+}

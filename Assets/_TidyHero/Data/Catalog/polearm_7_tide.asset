@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d423e41d99c20c04ab324872ba5ed66e, type: 3}
+  m_Name: polearm_7_tide
+  m_EditorClassIdentifier: TidyHero.Runtime::TidyHero.Tidy.TidyItemDefinition
+  itemId: polearm_7_tide
+  displayName: Flame-Tip Spear
+  owner: 2
+  description: 
+  category: Spear
+  family: polearm
+  rooms:
+  - armory
+  heroGear: 1
+  meshes:
+  - {fileID: -8670151273213183110, guid: 01bd224eccb0fb5489bc2a89d07e06a9, type: 3}
+  - {fileID: -8670151273213183110, guid: 0a1bf9a4c318c6444b74b5485a9b023b, type: 3}
+  - {fileID: -8670151273213183110, guid: fcfcab1c20484274bbda81eadf62a44d, type: 3}
+  - {fileID: -8670151273213183110, guid: a674bdf81f6090f4d8b090bcbd752d5b, type: 3}
+  - {fileID: -8670151273213183110, guid: 73961e6fafb1dfd4d8bea9998d5732d9, type: 3}
+  - {fileID: -8670151273213183110, guid: a6e83ec9d38b0394b881318414891c76, type: 3}
+  materials:
+  - {fileID: 2100000, guid: eabb7a763d1a3594dbb5237a5af1e1d8, type: 2}
+  - {fileID: 2100000, guid: ba7e422703106ca46bd26a494aa58ec2, type: 2}
+  - {fileID: 2100000, guid: ba7e422703106ca46bd26a494aa58ec2, type: 2}
+  - {fileID: 2100000, guid: 1a189999c9e5723458285c520d1b1719, type: 2}
+  - {fileID: 2100000, guid: cec39e7a41f98a04f8ad5bca87204ffb, type: 2}
+  - {fileID: 2100000, guid: 99a0c8ecd01d89d4e857b5f702cbe265, type: 2}
+  bounds:
+    m_Center: {x: 0.000025093555, y: 0.0182, z: 0}
+    m_Extent: {x: 0.725725, y: 0.01840804, z: 0.040937375}

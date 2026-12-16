@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d423e41d99c20c04ab324872ba5ed66e, type: 3}
+  m_Name: suitpart_ember_torso
+  m_EditorClassIdentifier: TidyHero.Runtime::TidyHero.Tidy.TidyItemDefinition
+  itemId: suitpart_ember_torso
+  displayName: Ember Chest Armor
+  owner: 1
+  description: 
+  category: 
+  family: 
+  rooms: []
+  heroGear: 1
+  meshes:
+  - {fileID: 4300000, guid: a9da1389bda0d8d40905d00308ccacaf, type: 2}
+  - {fileID: 4300000, guid: bbef1e6eb2f84a5439187a126457fcc8, type: 2}
+  - {fileID: 4300000, guid: 1d3bfb44e7abfac429ca93d4494e0240, type: 2}
+  - {fileID: 4300000, guid: 4eaf1292c0523a64689e1ae9ed44c521, type: 2}
+  materials:
+  - {fileID: 2100000, guid: 50edbf3e98ab852478727ce29f05b323, type: 2}
+  - {fileID: 2100000, guid: 1a189999c9e5723458285c520d1b1719, type: 2}
+  - {fileID: 2100000, guid: 4725c98ca99820348a3186140d7de072, type: 2}
+  - {fileID: 2100000, guid: 43cfa7777feda8247a83ec27a5f19a7d, type: 2}
+  bounds:
+    m_Center: {x: 0, y: 0.3651001, z: 0}
+    m_Extent: {x: 0.2974483, y: 0.36509997, z: 0.20409852}

@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d423e41d99c20c04ab324872ba5ed66e, type: 3}
+  m_Name: throwing_blade_1_grove
+  m_EditorClassIdentifier: TidyHero.Runtime::TidyHero.Tidy.TidyItemDefinition
+  itemId: throwing_blade_1_grove
+  displayName: Leaf Throwing Blade
+  owner: 3
+  description: 
+  category: Throwing Blade
+  family: throwing_blade
+  rooms:
+  - armory
+  heroGear: 1
+  meshes:
+  - {fileID: -8670151273213183110, guid: cd36ae7b944fcd04dae1023e93b1834a, type: 3}
+  - {fileID: -8670151273213183110, guid: 2a399719aad966f4fb2fe0c47ff54293, type: 3}
+  - {fileID: -8670151273213183110, guid: c990dd2f918a1454aa7068d496bb1e23, type: 3}
+  materials:
+  - {fileID: 2100000, guid: c0d748f83cc2a1447ae08a748aea75c7, type: 2}
+  - {fileID: 2100000, guid: ba7e422703106ca46bd26a494aa58ec2, type: 2}
+  - {fileID: 2100000, guid: 1a189999c9e5723458285c520d1b1719, type: 2}
+  bounds:
+    m_Center: {x: -0.024022534, y: 0.009, z: -0.0000089891255}
+    m_Extent: {x: 0.09767038, y: 0.0098, z: 0.03873139}

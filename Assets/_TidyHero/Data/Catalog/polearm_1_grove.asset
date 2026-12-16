@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d423e41d99c20c04ab324872ba5ed66e, type: 3}
+  m_Name: polearm_1_grove
+  m_EditorClassIdentifier: TidyHero.Runtime::TidyHero.Tidy.TidyItemDefinition
+  itemId: polearm_1_grove
+  displayName: Leaf-Blade Spear
+  owner: 3
+  description: 
+  category: Spear
+  family: polearm
+  rooms:
+  - armory
+  heroGear: 1
+  meshes:
+  - {fileID: -8670151273213183110, guid: eea172cd79f90ae408cef342f4e617bc, type: 3}
+  - {fileID: -8670151273213183110, guid: 15649167184333a4ea617811f68b5df5, type: 3}
+  - {fileID: -8670151273213183110, guid: d657a3924451f5842bea2dd38c6ba02f, type: 3}
+  - {fileID: -8670151273213183110, guid: 55545cb34280c634b8bd593023b3a1dd, type: 3}
+  - {fileID: -8670151273213183110, guid: 42588f23019d457488028b634ee86d36, type: 3}
+  materials:
+  - {fileID: 2100000, guid: c0d748f83cc2a1447ae08a748aea75c7, type: 2}
+  - {fileID: 2100000, guid: ba7e422703106ca46bd26a494aa58ec2, type: 2}
+  - {fileID: 2100000, guid: ba7e422703106ca46bd26a494aa58ec2, type: 2}
+  - {fileID: 2100000, guid: 82271e9977c63aa4babcb4f72c709a9c, type: 2}
+  - {fileID: 2100000, guid: cec39e7a41f98a04f8ad5bca87204ffb, type: 2}
+  bounds:
+    m_Center: {x: 0.000024974346, y: 0.018199999, z: 0}
+    m_Extent: {x: 0.800725, y: 0.018892813, z: 0.03464047}

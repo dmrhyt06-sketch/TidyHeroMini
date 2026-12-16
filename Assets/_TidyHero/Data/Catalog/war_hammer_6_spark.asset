@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d423e41d99c20c04ab324872ba5ed66e, type: 3}
+  m_Name: war_hammer_6_spark
+  m_EditorClassIdentifier: TidyHero.Runtime::TidyHero.Tidy.TidyItemDefinition
+  itemId: war_hammer_6_spark
+  displayName: Barrel-Head Mallet
+  owner: 4
+  description: 
+  category: Hammer
+  family: war_hammer
+  rooms:
+  - armory
+  heroGear: 1
+  meshes:
+  - {fileID: -8670151273213183110, guid: a681ce9f1d771f5479fa1105c260d158, type: 3}
+  - {fileID: -8670151273213183110, guid: 4df7ec70537db8545a21485a2530e4d9, type: 3}
+  - {fileID: -8670151273213183110, guid: 63e89e7c6d6ac1c4290d9bb61b77e3ce, type: 3}
+  - {fileID: -8670151273213183110, guid: cf22e6f3a30e9d64e8b326029f0589d2, type: 3}
+  materials:
+  - {fileID: 2100000, guid: 10e4c4c92963fb049865e18612c0abc1, type: 2}
+  - {fileID: 2100000, guid: 66ace824d22cea4468ca7cdb30243c0c, type: 2}
+  - {fileID: 2100000, guid: 1a189999c9e5723458285c520d1b1719, type: 2}
+  - {fileID: 2100000, guid: cec39e7a41f98a04f8ad5bca87204ffb, type: 2}
+  bounds:
+    m_Center: {x: 0, y: 0.2397998, z: 0.000002861023}
+    m_Extent: {x: 0.1244, y: 0.23975015, z: 0.08094749}

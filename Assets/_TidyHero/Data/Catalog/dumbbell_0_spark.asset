@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d423e41d99c20c04ab324872ba5ed66e, type: 3}
+  m_Name: dumbbell_0_spark
+  m_EditorClassIdentifier: TidyHero.Runtime::TidyHero.Tidy.TidyItemDefinition
+  itemId: dumbbell_0_spark
+  displayName: 5 kg Dumbbell
+  owner: 4
+  description: 
+  category: Dumbbell
+  family: dumbbell
+  rooms:
+  - training
+  heroGear: 1
+  meshes:
+  - {fileID: -8670151273213183110, guid: c7867fc5b9d2bf74381bce64cd45a0d6, type: 3}
+  - {fileID: -8670151273213183110, guid: 6a2515af9baa2a6458d9fb6192a25c21, type: 3}
+  - {fileID: -8670151273213183110, guid: 837cf1f9e5080014dbfee25d0459aff0, type: 3}
+  materials:
+  - {fileID: 2100000, guid: 10e4c4c92963fb049865e18612c0abc1, type: 2}
+  - {fileID: 2100000, guid: c14bcb4a1d683a64d857ee54e094f17f, type: 2}
+  - {fileID: 2100000, guid: ba7e422703106ca46bd26a494aa58ec2, type: 2}
+  bounds:
+    m_Center: {x: 0, y: 0.046766333, z: 0}
+    m_Extent: {x: 0.1555, y: 0.046766333, z: 0.0525}

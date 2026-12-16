@@ -1,0 +1,16 @@
+{
+  "family": "wrist_launcher",
+  "category": "Wrist Launcher",
+  "rooms": ["armory", "training"],
+  "heroGear": true,
+  "variants": [
+    { "v": 0, "name": "Reel Line Launcher", "parts": ["body", "trim", "steel", "dark"] },
+    { "v": 1, "name": "Cartridge Bracer", "parts": ["body", "dark", "glowYellow", "trim"] },
+    { "v": 2, "name": "Grapple Bracer", "parts": ["body", "steel", "gold", "trim"] },
+    { "v": 3, "name": "Comm Bracelet", "parts": ["body", "dark", "screen", "trim"] },
+    { "v": 4, "name": "Shield Emitter Bracer", "parts": ["body", "steel", "glowCyan", "trim"] },
+    { "v": 5, "name": "Twin-Barrel Bracer", "parts": ["body", "dark", "steel", "glowRed"] },
+    { "v": 6, "name": "Finned Arm Guard", "parts": ["body", "trim", "steel"] },
+    { "v": 7, "name": "Coil Bracer", "parts": ["body", "gold", "glowYellow", "dark"] }
+  ]
+}

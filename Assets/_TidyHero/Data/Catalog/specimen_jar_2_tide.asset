@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d423e41d99c20c04ab324872ba5ed66e, type: 3}
+  m_Name: specimen_jar_2_tide
+  m_EditorClassIdentifier: TidyHero.Runtime::TidyHero.Tidy.TidyItemDefinition
+  itemId: specimen_jar_2_tide
+  displayName: Brain Jar
+  owner: 2
+  description: 
+  category: Creature Jar
+  family: specimen_jar
+  rooms:
+  - lab
+  heroGear: 1
+  meshes:
+  - {fileID: -8670151273213183110, guid: e8dc7518b514a6b418eaffe58ea47c17, type: 3}
+  - {fileID: -8670151273213183110, guid: 09fe95cd90b1c90498e6703c773b4f9e, type: 3}
+  - {fileID: -8670151273213183110, guid: 2b65295224c54604eb7bdf1b4491731c, type: 3}
+  - {fileID: -8670151273213183110, guid: 3b56d4818f7a66646bb956d861c1c719, type: 3}
+  materials:
+  - {fileID: 2100000, guid: 4ccc3c370ed12914ea0ba984fb3e0249, type: 2}
+  - {fileID: 2100000, guid: 6adc2671552586041acf2fcf6521ab26, type: 2}
+  - {fileID: 2100000, guid: eabb7a763d1a3594dbb5237a5af1e1d8, type: 2}
+  - {fileID: 2100000, guid: 43cfa7777feda8247a83ec27a5f19a7d, type: 2}
+  bounds:
+    m_Center: {x: 0, y: 0.105000004, z: 0}
+    m_Extent: {x: 0.062386885, y: 0.1056, z: 0.062386885}

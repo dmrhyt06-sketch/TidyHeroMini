@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d423e41d99c20c04ab324872ba5ed66e, type: 3}
+  m_Name: throwing_blade_2_grove
+  m_EditorClassIdentifier: TidyHero.Runtime::TidyHero.Tidy.TidyItemDefinition
+  itemId: throwing_blade_2_grove
+  displayName: Lightning Throwing Blade
+  owner: 3
+  description: 
+  category: Throwing Blade
+  family: throwing_blade
+  rooms:
+  - armory
+  heroGear: 1
+  meshes:
+  - {fileID: -8670151273213183110, guid: 8767eb5e6bd8eff4dbf4144681bb468e, type: 3}
+  - {fileID: -8670151273213183110, guid: 0a405ef7d37a1674b8c2b197b3b95228, type: 3}
+  - {fileID: -8670151273213183110, guid: df42e4bd9ff6c61468c382d43121c606, type: 3}
+  materials:
+  - {fileID: 2100000, guid: c0d748f83cc2a1447ae08a748aea75c7, type: 2}
+  - {fileID: 2100000, guid: 1a189999c9e5723458285c520d1b1719, type: 2}
+  - {fileID: 2100000, guid: 50edbf3e98ab852478727ce29f05b323, type: 2}
+  bounds:
+    m_Center: {x: 0.002000004, y: 0.009000001, z: 0.0029999986}
+    m_Extent: {x: 0.10924578, y: 0.00995, z: 0.043298163}

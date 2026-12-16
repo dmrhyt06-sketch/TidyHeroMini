@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d423e41d99c20c04ab324872ba5ed66e, type: 3}
+  m_Name: gadget_capsule_6_team
+  m_EditorClassIdentifier: TidyHero.Runtime::TidyHero.Tidy.TidyItemDefinition
+  itemId: gadget_capsule_6_team
+  displayName: 4-Tube Drip Rack
+  owner: 0
+  description: 
+  category: Test Tube Rack
+  family: gadget_capsule
+  rooms:
+  - lab
+  heroGear: 0
+  meshes:
+  - {fileID: -8670151273213183110, guid: b6888a4304406a545925f0b393360975, type: 3}
+  - {fileID: -8670151273213183110, guid: fb6fa19f1f9bf4d40adce2c2d033a5fc, type: 3}
+  - {fileID: -8670151273213183110, guid: f49db1f1c0cce874dae7451109b9eec0, type: 3}
+  - {fileID: -8670151273213183110, guid: 3d6cd515f56ee754a80aedcc5e9f0e0a, type: 3}
+  materials:
+  - {fileID: 2100000, guid: 4ccc3c370ed12914ea0ba984fb3e0249, type: 2}
+  - {fileID: 2100000, guid: bc0a682e54025f6448c7bdec995a0fdb, type: 2}
+  - {fileID: 2100000, guid: 64f5d825b4628144397e87dbab405989, type: 2}
+  - {fileID: 2100000, guid: 84e7a6a862de31e49b0b4f7b8bcb7e2b, type: 2}
+  bounds:
+    m_Center: {x: 0, y: 0.06530204, z: 0}
+    m_Extent: {x: 0.07, y: 0.06530204, z: 0.032}

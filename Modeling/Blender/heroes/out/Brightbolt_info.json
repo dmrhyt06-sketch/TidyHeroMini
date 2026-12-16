@@ -1,0 +1,16 @@
+{
+ "name": "Brightbolt",
+ "tris": 35327,
+ "verts": 17859,
+ "swatches": [
+  "under",
+  "skin",
+  "plate",
+  "plate2",
+  "orange",
+  "glow",
+  "visor",
+  "guard"
+ ],
+ "bones": 33
+}

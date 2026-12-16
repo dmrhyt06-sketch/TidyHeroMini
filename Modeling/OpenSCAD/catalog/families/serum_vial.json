@@ -1,0 +1,20 @@
+{
+  "family": "serum_vial",
+  "category": "Bubbling Flask",
+  "rooms": ["armory", "wc"],
+  "heroGear": false,
+  "variants": [
+    { "v": 0, "name": "Test Tube Rack", "parts": ["trim", "body", "glass"] },
+    { "v": 1, "name": "Serum Bottle", "parts": ["body", "glass", "trim"] },
+    { "v": 2, "name": "Lab Flask", "parts": ["body", "glass", "trim"] },
+    { "v": 3, "name": "Petri Dish Stack", "parts": ["body", "glass"] },
+    { "v": 4, "name": "Sample Case", "parts": ["body", "glass", "trim", "metal"] },
+    { "v": 5, "name": "Injector Pen", "parts": ["body", "glass", "trim"] },
+    { "v": 6, "name": "Dropper Bottle", "parts": ["body", "glass", "trim", "rubber"] },
+    { "v": 7, "name": "Round-Bottom Flask", "parts": ["glassClear", "body", "cream", "lightWood"] },
+    { "v": 8, "name": "Volumetric Flask", "parts": ["glassClear", "body", "cream", "lightWood"] },
+    { "v": 9, "name": "Erlenmeyer Flask", "parts": ["glassClear", "body", "cream", "lightWood"] },
+    { "v": 10, "name": "Spouted Beaker", "parts": ["glassClear", "body", "cream", "lightWood"] },
+    { "v": 11, "name": "Side-Arm Flask", "parts": ["glassClear", "body", "cream", "lightWood"] }
+  ]
+}

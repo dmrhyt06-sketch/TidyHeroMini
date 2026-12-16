@@ -1,0 +1,13 @@
+{
+  "family": "medicine_ball",
+  "category": "Medicine Ball",
+  "rooms": ["training"],
+  "heroGear": true,
+  "variants": [
+    { "v": 0, "name": "3 kg Medicine Ball", "parts": ["body", "trim", "steel"] },
+    { "v": 1, "name": "5 kg Medicine Ball", "parts": ["body", "trim", "leather", "steel"] },
+    { "v": 2, "name": "7 kg Medicine Ball", "parts": ["body", "trim"] },
+    { "v": 3, "name": "9 kg Medicine Ball", "parts": ["body", "trim", "steel"] },
+    { "v": 4, "name": "12 kg Medicine Ball", "parts": ["body", "rubber", "steel", "trim"] }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "family": "emblem_plaque",
+  "category": "Amblem",
+  "rooms": ["reception", "briefing", "hall"],
+  "heroGear": true,
+  "variants": [
+    { "v": 0, "name": "Ayaklı Alev Amblemi", "parts": ["wood", "body", "gold"] },
+    { "v": 1, "name": "Dalga Plaketi", "parts": ["body", "trim", "gold"] },
+    { "v": 2, "name": "Kalkanlı Yaprak Amblemi", "parts": ["lightWood", "body", "gold"] },
+    { "v": 3, "name": "Yuvarlak Şimşek Plaketi", "parts": ["body", "trim", "glowYellow"] },
+    { "v": 4, "name": "Takım Altıgeni Kupası", "parts": ["dark", "body", "gold", "trim"] },
+    { "v": 5, "name": "Altıgen Alev Plaketi", "parts": ["body", "trim", "gold"] },
+    { "v": 6, "name": "Dalga Diski", "parts": ["wood", "body", "glowCyan"] },
+    { "v": 7, "name": "Takım Amblemleri Plaketi", "parts": ["body", "trim", "gold"] }
+  ]
+}

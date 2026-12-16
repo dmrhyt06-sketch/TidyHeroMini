@@ -1,0 +1,19 @@
+{
+ "name": "Spark",
+ "tris": 40823,
+ "verts": 20600,
+ "swatches": [
+  "suit",
+  "skin",
+  "indigo",
+  "jacket",
+  "copper",
+  "volt",
+  "visor",
+  "mouth",
+  "teeth",
+  "hair",
+  "hair2"
+ ],
+ "bones": 33
+}

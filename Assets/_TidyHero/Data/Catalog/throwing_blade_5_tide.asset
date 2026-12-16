@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d423e41d99c20c04ab324872ba5ed66e, type: 3}
+  m_Name: throwing_blade_5_tide
+  m_EditorClassIdentifier: TidyHero.Runtime::TidyHero.Tidy.TidyItemDefinition
+  itemId: throwing_blade_5_tide
+  displayName: Vortex Throwing Blade
+  owner: 2
+  description: 
+  category: Throwing Blade
+  family: throwing_blade
+  rooms:
+  - armory
+  heroGear: 1
+  meshes:
+  - {fileID: -8670151273213183110, guid: 63ff43082cb63614e8a87070c45f91cf, type: 3}
+  - {fileID: -8670151273213183110, guid: e4958e50dd4186b4aa1111ba10de5c52, type: 3}
+  - {fileID: -8670151273213183110, guid: f5e0a3cafb37c22488738be581c00de4, type: 3}
+  materials:
+  - {fileID: 2100000, guid: eabb7a763d1a3594dbb5237a5af1e1d8, type: 2}
+  - {fileID: 2100000, guid: ba7e422703106ca46bd26a494aa58ec2, type: 2}
+  - {fileID: 2100000, guid: 123c613459640dc4b98008682869a765, type: 2}
+  bounds:
+    m_Center: {x: 0.0065211207, y: 0.009, z: 0.0014832318}
+    m_Extent: {x: 0.092076614, y: 0.01, z: 0.08557564}

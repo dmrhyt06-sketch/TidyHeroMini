@@ -1,0 +1,16 @@
+{
+  "family": "war_hammer",
+  "category": "Hammer",
+  "rooms": ["armory", "training"],
+  "heroGear": true,
+  "variants": [
+    { "v": 0, "name": "Octagonal Storm Hammer", "parts": ["body", "leather", "gold", "steel"] },
+    { "v": 1, "name": "Geode Hammer", "parts": ["body", "bodyGlow", "stoneGrey", "leather"] },
+    { "v": 2, "name": "Double-Faced War Hammer", "parts": ["body", "leather", "gold"] },
+    { "v": 3, "name": "Shardstone Hammer", "parts": ["body", "steel", "bodyGlow", "bodyCore", "bodyGlow_2", "stoneMoss_1", "stoneMoss_2", "stoneMoss_3", "stoneMoss_4", "stoneMoss_5", "stoneMoss_6", "stoneMoss_7", "stoneMoss_8", "stoneMoss_9", "stoneMoss_10"] },
+    { "v": 4, "name": "Hex-Head Hammer", "parts": ["body", "wood", "gold"] },
+    { "v": 5, "name": "Long Sledgehammer", "parts": ["body", "wood", "steel"] },
+    { "v": 6, "name": "Barrel-Head Mallet", "parts": ["body", "wood", "gold", "leather"] },
+    { "v": 7, "name": "Hex Ram Hammer", "parts": ["body", "leather", "gold", "steel"] }
+  ]
+}

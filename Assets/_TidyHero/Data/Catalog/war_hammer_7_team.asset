@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d423e41d99c20c04ab324872ba5ed66e, type: 3}
+  m_Name: war_hammer_7_team
+  m_EditorClassIdentifier: TidyHero.Runtime::TidyHero.Tidy.TidyItemDefinition
+  itemId: war_hammer_7_team
+  displayName: Hex Ram Hammer
+  owner: 0
+  description: 
+  category: Hammer
+  family: war_hammer
+  rooms:
+  - armory
+  heroGear: 1
+  meshes:
+  - {fileID: -8670151273213183110, guid: ace6f4a289da07c4885dd0dd074e9e0f, type: 3}
+  - {fileID: -8670151273213183110, guid: 781f2d6e35d81fb40b77c5846174fff6, type: 3}
+  - {fileID: -8670151273213183110, guid: 9df8d4028da31f743abae0cae73345f0, type: 3}
+  - {fileID: -8670151273213183110, guid: f476c1457e33b6c4e88d68940e4e2591, type: 3}
+  materials:
+  - {fileID: 2100000, guid: bc0a682e54025f6448c7bdec995a0fdb, type: 2}
+  - {fileID: 2100000, guid: cec39e7a41f98a04f8ad5bca87204ffb, type: 2}
+  - {fileID: 2100000, guid: 1a189999c9e5723458285c520d1b1719, type: 2}
+  - {fileID: 2100000, guid: ba7e422703106ca46bd26a494aa58ec2, type: 2}
+  bounds:
+    m_Center: {x: 0, y: 0.2359388, z: 0}
+    m_Extent: {x: 0.09564952, y: 0.23646122, z: 0.13675001}

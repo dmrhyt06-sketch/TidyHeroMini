@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d423e41d99c20c04ab324872ba5ed66e, type: 3}
+  m_Name: power_cell_4_ember
+  m_EditorClassIdentifier: TidyHero.Runtime::TidyHero.Tidy.TidyItemDefinition
+  itemId: power_cell_4_ember
+  displayName: Field Microscope
+  owner: 1
+  description: 
+  category: Microscope
+  family: power_cell
+  rooms:
+  - lab
+  heroGear: 0
+  meshes:
+  - {fileID: -8670151273213183110, guid: b962637766c97a34788717259d2534db, type: 3}
+  - {fileID: -8670151273213183110, guid: 99081f1e4e605064f8185065fe2b5b86, type: 3}
+  - {fileID: -8670151273213183110, guid: 00ec4a0d0fe143147828ce618055b99b, type: 3}
+  - {fileID: -8670151273213183110, guid: 864604baef3848a448e52c1b84c318f0, type: 3}
+  materials:
+  - {fileID: 2100000, guid: 43a3141f6042400438da2fdbb27dd279, type: 2}
+  - {fileID: 2100000, guid: ba7e422703106ca46bd26a494aa58ec2, type: 2}
+  - {fileID: 2100000, guid: 6adc2671552586041acf2fcf6521ab26, type: 2}
+  - {fileID: 2100000, guid: 9cbe7b5061054154c979266b4a8602a4, type: 2}
+  bounds:
+    m_Center: {x: 0.010658264, y: 0.108427145, z: 0}
+    m_Extent: {x: 0.07434173, y: 0.108427145, z: 0.055}

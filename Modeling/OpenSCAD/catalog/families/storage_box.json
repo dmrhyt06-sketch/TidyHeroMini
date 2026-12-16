@@ -1,0 +1,16 @@
+{
+  "family": "storage_box",
+  "category": "Saklama Kutusu",
+  "rooms": ["hall", "costume", "armory"],
+  "heroGear": false,
+  "variants": [
+    { "v": 0, "name": "Kapaklı Kutu", "parts": ["body", "trim"] },
+    { "v": 1, "name": "Ayakkabı Kutusu", "parts": ["body", "trim", "paper"] },
+    { "v": 2, "name": "Açık Kasa", "parts": ["body", "trim"] },
+    { "v": 3, "name": "Mandallı Sandık", "parts": ["body", "trim", "gold"] },
+    { "v": 4, "name": "Arşiv Kutusu", "parts": ["body", "trim", "paper", "dark"] },
+    { "v": 5, "name": "Yuvarlak Şapka Kutusu", "parts": ["body", "trim", "fabric"] },
+    { "v": 6, "name": "Çekmeceli Kutu", "parts": ["body", "trim", "metal"] },
+    { "v": 7, "name": "Klipsli Saklama Kutusu", "parts": ["body", "trim", "white"] }
+  ]
+}

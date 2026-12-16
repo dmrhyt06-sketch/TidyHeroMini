@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d423e41d99c20c04ab324872ba5ed66e, type: 3}
+  m_Name: weight_plate_1_grove
+  m_EditorClassIdentifier: TidyHero.Runtime::TidyHero.Tidy.TidyItemDefinition
+  itemId: weight_plate_1_grove
+  displayName: 10 kg Weight Plate
+  owner: 3
+  description: 
+  category: Weight Plate
+  family: weight_plate
+  rooms:
+  - training
+  heroGear: 1
+  meshes:
+  - {fileID: -8670151273213183110, guid: b44292e5f58706249b55112638bf20a5, type: 3}
+  - {fileID: -8670151273213183110, guid: 812ea27af8c3ba74a82f9ac7c935715b, type: 3}
+  - {fileID: -8670151273213183110, guid: 22a87080475be824cb45c9a89d745acb, type: 3}
+  materials:
+  - {fileID: 2100000, guid: c0d748f83cc2a1447ae08a748aea75c7, type: 2}
+  - {fileID: 2100000, guid: 82271e9977c63aa4babcb4f72c709a9c, type: 2}
+  - {fileID: 2100000, guid: ba7e422703106ca46bd26a494aa58ec2, type: 2}
+  bounds:
+    m_Center: {x: 0, y: 0.0175, z: 0}
+    m_Extent: {x: 0.1575, y: 0.018250002, z: 0.1575}

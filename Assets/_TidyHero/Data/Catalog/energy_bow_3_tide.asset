@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d423e41d99c20c04ab324872ba5ed66e, type: 3}
+  m_Name: energy_bow_3_tide
+  m_EditorClassIdentifier: TidyHero.Runtime::TidyHero.Tidy.TidyItemDefinition
+  itemId: energy_bow_3_tide
+  displayName: Energy Bow
+  owner: 2
+  description: 
+  category: Bow
+  family: energy_bow
+  rooms:
+  - armory
+  heroGear: 1
+  meshes:
+  - {fileID: -8670151273213183110, guid: 4fb489c3c06bbaf4fbe5eabc25b0e2c3, type: 3}
+  - {fileID: -8670151273213183110, guid: 159464fc9363f2540ac5d36721133e52, type: 3}
+  - {fileID: -8670151273213183110, guid: 6229b87c9b80d2341b286044f98137e5, type: 3}
+  - {fileID: -8670151273213183110, guid: 9e9df44b3fad6cc46873e0856ffafa05, type: 3}
+  materials:
+  - {fileID: 2100000, guid: eabb7a763d1a3594dbb5237a5af1e1d8, type: 2}
+  - {fileID: 2100000, guid: 123c613459640dc4b98008682869a765, type: 2}
+  - {fileID: 2100000, guid: 28296dab28f342e41a3713e5b76c7812, type: 2}
+  - {fileID: 2100000, guid: ba7e422703106ca46bd26a494aa58ec2, type: 2}
+  bounds:
+    m_Center: {x: 0, y: 0.018350001, z: 0.004050702}
+    m_Extent: {x: 0.4963249, y: 0.024950001, z: 0.117699295}

@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d423e41d99c20c04ab324872ba5ed66e, type: 3}
+  m_Name: energy_crystal_3_team
+  m_EditorClassIdentifier: TidyHero.Runtime::TidyHero.Tidy.TidyItemDefinition
+  itemId: energy_crystal_3_team
+  displayName: Crown Energy Crystal
+  owner: 0
+  description: 
+  category: Energy Crystal
+  family: energy_crystal
+  rooms:
+  - lab
+  heroGear: 1
+  meshes:
+  - {fileID: -8670151273213183110, guid: 4e39c9115e488ec4aa10963219bf63e9, type: 3}
+  - {fileID: -8670151273213183110, guid: 566d74e12bcf26d4389294a53e65b1de, type: 3}
+  - {fileID: -8670151273213183110, guid: 86c26085c07105f49844cc664a174485, type: 3}
+  - {fileID: -8670151273213183110, guid: db9f71dc99496c2488050673d0d00891, type: 3}
+  materials:
+  - {fileID: 2100000, guid: 79c158c44d6e2cb4cab0a6d1f4ac85c8, type: 2}
+  - {fileID: 2100000, guid: fb61a7dc8ca92484bb7e96467986da87, type: 2}
+  - {fileID: 2100000, guid: ba7e422703106ca46bd26a494aa58ec2, type: 2}
+  - {fileID: 2100000, guid: f10a707c2ad658a48b6a09e9244a14b5, type: 2}
+  bounds:
+    m_Center: {x: -0.000000074505806, y: 0.122250006, z: 0.0089529455}
+    m_Extent: {x: 0.08414766, y: 0.12300001, z: 0.082454205}

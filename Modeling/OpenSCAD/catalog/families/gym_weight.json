@@ -1,0 +1,14 @@
+{
+  "family": "gym_weight",
+  "category": "Ağırlık",
+  "rooms": ["training"],
+  "heroGear": false,
+  "variants": [
+    { "v": 0, "name": "Dambıl", "parts": ["body", "metal", "rubber"] },
+    { "v": 1, "name": "Kettlebell", "parts": ["body", "trim"] },
+    { "v": 2, "name": "Ağırlık Plakası", "parts": ["body", "metal"] },
+    { "v": 3, "name": "Altıgen Dambıl", "parts": ["body", "metal", "trim"] },
+    { "v": 4, "name": "Ayak Ağırlığı", "parts": ["body", "trim", "metal"] },
+    { "v": 5, "name": "Tutmalı Sağlık Topu", "parts": ["body", "trim"] }
+  ]
+}

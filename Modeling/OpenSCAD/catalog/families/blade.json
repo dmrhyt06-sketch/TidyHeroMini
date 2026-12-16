@@ -1,0 +1,13 @@
+﻿{
+  "family": "blade",
+  "category": "Sword",
+  "rooms": ["armory"],
+  "heroGear": true,
+  "variants": [
+    { "v": 0, "name": "Circuit Katana", "parts": ["body", "steel", "bodyGlow", "bodyGlow_2", "suitDark", "trim", "bodyCore"] },
+    { "v": 1, "name": "Vanguard Broadsword", "parts": ["body", "steel", "bodyGlow", "trim", "suitDark", "leather", "bodyCore"] },
+    { "v": 2, "name": "Fangback Saber", "parts": ["body", "steel", "bodyGlow", "suitDark", "trim", "leather"] },
+    { "v": 6, "name": "Faultline Greatsword", "parts": ["body", "steel", "steel_2", "trim", "leather", "bodyGlow", "bodyGlow_2", "bodyCore", "stoneMoss_1", "stoneMoss_2", "stoneMoss_3", "stoneMoss_4", "stoneMoss_5", "stoneMoss_6", "stoneMoss_7", "stoneMoss_8", "stoneMoss_9", "stoneMoss_10"] },
+    { "v": 7, "name": "Magma Cleaver", "parts": ["body", "steel", "suitDark", "bodyGlow", "trim", "leather", "bodyCore"] }
+  ]
+}

@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d423e41d99c20c04ab324872ba5ed66e, type: 3}
+  m_Name: water_bottle_1_team
+  m_EditorClassIdentifier: TidyHero.Runtime::TidyHero.Tidy.TidyItemDefinition
+  itemId: water_bottle_1_team
+  displayName: Thermos
+  owner: 0
+  description: 
+  category: Water Bottle
+  family: water_bottle
+  rooms:
+  - training
+  heroGear: 0
+  meshes:
+  - {fileID: -8670151273213183110, guid: 94ccb01811622484c87fad76e906fe1f, type: 3}
+  - {fileID: -8670151273213183110, guid: c2a8432e62a419b4193b050711befe55, type: 3}
+  - {fileID: -8670151273213183110, guid: 94d44ec38c7761d4eb887dac55816cdd, type: 3}
+  materials:
+  - {fileID: 2100000, guid: bc0a682e54025f6448c7bdec995a0fdb, type: 2}
+  - {fileID: 2100000, guid: ba7e422703106ca46bd26a494aa58ec2, type: 2}
+  - {fileID: 2100000, guid: fb61a7dc8ca92484bb7e96467986da87, type: 2}
+  bounds:
+    m_Center: {x: 0, y: 0.11992499, z: -0.001125969}
+    m_Extent: {x: 0.03674806, y: 0.120675, z: 0.037874028}

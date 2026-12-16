@@ -1,0 +1,15 @@
+{
+  "family": "gadget_capsule",
+  "category": "Test Tube Rack",
+  "rooms": ["lab"],
+  "heroGear": false,
+  "variants": [
+    { "v": 0, "name": "6-Tube Rack", "parts": ["glassClear", "body", "lightWood", "cream"] },
+    { "v": 1, "name": "Mini Drone", "parts": ["body", "trim", "dark", "glowCyan"] },
+    { "v": 2, "name": "2-Tube Clip Stand", "parts": ["glassClear", "body", "lightWood", "cream"] },
+    { "v": 3, "name": "Grapple Head", "parts": ["body", "metal", "trim"] },
+    { "v": 4, "name": "3-Tube Block", "parts": ["glassClear", "body", "lightWood", "cream"] },
+    { "v": 5, "name": "5-Tube Carry Rack", "parts": ["glassClear", "body", "lightWood", "cream"] },
+    { "v": 6, "name": "4-Tube Drip Rack", "parts": ["glassClear", "body", "lightWood", "cream"] }
+  ]
+}

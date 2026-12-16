@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d423e41d99c20c04ab324872ba5ed66e, type: 3}
+  m_Name: kettlebell_2_ember
+  m_EditorClassIdentifier: TidyHero.Runtime::TidyHero.Tidy.TidyItemDefinition
+  itemId: kettlebell_2_ember
+  displayName: 16 kg Kettlebell
+  owner: 1
+  description: 
+  category: Kettlebell
+  family: kettlebell
+  rooms:
+  - training
+  heroGear: 1
+  meshes:
+  - {fileID: -8670151273213183110, guid: 16cc45933a882284387cb13d7592b216, type: 3}
+  - {fileID: -8670151273213183110, guid: 5adb2f093f406c346b7fbd23111fc53f, type: 3}
+  - {fileID: -8670151273213183110, guid: b9a33830fb5ccc34d86c2fe3a7604331, type: 3}
+  - {fileID: -8670151273213183110, guid: 78e2c578418f06c49b7109e1a1237cfe, type: 3}
+  materials:
+  - {fileID: 2100000, guid: 43a3141f6042400438da2fdbb27dd279, type: 2}
+  - {fileID: 2100000, guid: 25fe60ac0c78d0a4e9e8bfe2adedce0b, type: 2}
+  - {fileID: 2100000, guid: ba7e422703106ca46bd26a494aa58ec2, type: 2}
+  - {fileID: 2100000, guid: 56493ea0f183719438b1cc1ccabb4fa8, type: 2}
+  bounds:
+    m_Center: {x: 0, y: 0.13591321, z: 0}
+    m_Extent: {x: 0.1024, y: 0.13621321, z: 0.0881912}

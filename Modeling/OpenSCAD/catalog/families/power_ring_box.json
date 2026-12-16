@@ -1,0 +1,16 @@
+{
+  "family": "power_ring_box",
+  "category": "Güç Yüzüğü",
+  "rooms": ["costume", "lounge", "briefing"],
+  "heroGear": true,
+  "variants": [
+    { "v": 0, "name": "Pırlanta Taşlı Güç Yüzüğü", "parts": ["body", "cream", "gold", "gemRed"] },
+    { "v": 1, "name": "Kare Taşlı Güç Yüzüğü", "parts": ["body", "dark", "steel", "gemBlue"] },
+    { "v": 2, "name": "Altıgen Taşlı Güç Yüzüğü", "parts": ["body", "cream", "gold", "gemGreen"] },
+    { "v": 3, "name": "Uzun Kesim Taşlı Yüzük", "parts": ["body", "fabric", "gold", "gemYellow"] },
+    { "v": 4, "name": "İstiridye Kutulu Damla Yüzük", "parts": ["body", "cream", "steel", "gemBlue"] },
+    { "v": 5, "name": "Mühürlü Güç Yüzüğü", "parts": ["body", "dark", "gold", "trim"] },
+    { "v": 6, "name": "Çift Taşlı Güç Yüzüğü", "parts": ["body", "dark", "gold", "gemRed"] },
+    { "v": 7, "name": "Işıklı Güç Yüzüğü", "parts": ["body", "cream", "steel", "glowCyan"] }
+  ]
+}

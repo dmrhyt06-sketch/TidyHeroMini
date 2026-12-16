@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d423e41d99c20c04ab324872ba5ed66e, type: 3}
+  m_Name: power_gauntlet_7_grove
+  m_EditorClassIdentifier: TidyHero.Runtime::TidyHero.Tidy.TidyItemDefinition
+  itemId: power_gauntlet_7_grove
+  displayName: Rocket Fist
+  owner: 3
+  description: 
+  category: Power Gauntlet
+  family: power_gauntlet
+  rooms:
+  - armory
+  heroGear: 1
+  meshes:
+  - {fileID: -8670151273213183110, guid: c9b83ca5ee034ef4382b0b4aef6a937a, type: 3}
+  - {fileID: -8670151273213183110, guid: 00a56e5f926fa7c4398038501069b568, type: 3}
+  - {fileID: -8670151273213183110, guid: 43d94df44eb5d654da63842fb6bc4ef4, type: 3}
+  - {fileID: -8670151273213183110, guid: 9ec06018703510e458e95792dace0bc9, type: 3}
+  materials:
+  - {fileID: 2100000, guid: c0d748f83cc2a1447ae08a748aea75c7, type: 2}
+  - {fileID: 2100000, guid: ba7e422703106ca46bd26a494aa58ec2, type: 2}
+  - {fileID: 2100000, guid: 82271e9977c63aa4babcb4f72c709a9c, type: 2}
+  - {fileID: 2100000, guid: 25565664e9d700242969952450c187b2, type: 2}
+  bounds:
+    m_Center: {x: 0, y: 0.1157, z: 0.010125}
+    m_Extent: {x: 0.07678247, y: 0.1163, z: 0.059875}

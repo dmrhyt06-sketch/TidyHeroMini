@@ -1,0 +1,16 @@
+{
+  "family": "binder_folder",
+  "category": "Dosya",
+  "rooms": ["briefing", "reception"],
+  "heroGear": false,
+  "variants": [
+    { "v": 0, "name": "Halkalı Klasör", "parts": ["body", "paper", "trim", "metal"] },
+    { "v": 1, "name": "Belge Dosyası", "parts": ["body", "paper", "trim"] },
+    { "v": 2, "name": "Klipsli Pano", "parts": ["body", "paper", "metal", "trim"] },
+    { "v": 3, "name": "Evrak Rafı", "parts": ["body", "paper"] },
+    { "v": 4, "name": "Görev Dosyası", "parts": ["body", "trim", "leather", "gold"] },
+    { "v": 5, "name": "Zarf Destesi", "parts": ["body", "trim", "rubber"] },
+    { "v": 6, "name": "Körüklü Dosya", "parts": ["body", "trim", "dark"] },
+    { "v": 7, "name": "Dergi Kutusu", "parts": ["body", "paper", "trim"] }
+  ]
+}

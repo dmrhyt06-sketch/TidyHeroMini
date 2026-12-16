@@ -1,0 +1,16 @@
+{
+  "family": "mystic_amulet",
+  "category": "Tılsım",
+  "rooms": ["costume", "lounge", "briefing"],
+  "heroGear": true,
+  "variants": [
+    { "v": 0, "name": "Tohum Muskası", "parts": ["body", "gold", "plant"] },
+    { "v": 1, "name": "Güneş Madalyonu", "parts": ["body", "gold", "glowGold"] },
+    { "v": 2, "name": "Dalga Madalyonu", "parts": ["body", "steel", "gemBlue"] },
+    { "v": 3, "name": "Alev Tılsımı", "parts": ["body", "gold", "glowRed"] },
+    { "v": 4, "name": "Kristal Kolye", "parts": ["body", "steel", "gemGreen"] },
+    { "v": 5, "name": "Altıgen Takım Madalyonu", "parts": ["body", "gold", "trim"] },
+    { "v": 6, "name": "Şimşek Halkalı Tılsım", "parts": ["body", "steel", "glowYellow"] },
+    { "v": 7, "name": "Sarmal Muska", "parts": ["body", "gold", "gemYellow"] }
+  ]
+}

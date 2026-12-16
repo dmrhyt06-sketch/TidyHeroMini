@@ -1,0 +1,16 @@
+{
+  "family": "hero_goggles",
+  "category": "Gözlük",
+  "rooms": ["costume", "training"],
+  "heroGear": true,
+  "variants": [
+    { "v": 0, "name": "Yuvarlak Gözlük", "parts": ["rubber", "body", "glass"] },
+    { "v": 1, "name": "Oval Gözlük", "parts": ["trim", "body", "glowCyan"] },
+    { "v": 2, "name": "Tek Camlı Gözlük", "parts": ["trim", "body", "glowGold"] },
+    { "v": 3, "name": "Kalkan Camlı Gözlük", "parts": ["rubber", "body", "glass"] },
+    { "v": 4, "name": "Pilot Gözlüğü", "parts": ["leather", "body", "glass", "gold"] },
+    { "v": 5, "name": "Altıgen Gözlük", "parts": ["dark", "body", "glowCyan"] },
+    { "v": 6, "name": "Yakınlaştırmalı Gözlük", "parts": ["rubber", "body", "glass", "steel"] },
+    { "v": 7, "name": "Keskin Camlı Gözlük", "parts": ["trim", "body", "glowRed"] }
+  ]
+}

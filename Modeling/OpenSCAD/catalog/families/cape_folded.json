@@ -1,0 +1,16 @@
+{
+  "family": "cape_folded",
+  "category": "Pelerin",
+  "rooms": ["costume", "lounge"],
+  "heroGear": true,
+  "variants": [
+    { "v": 0, "name": "Katlanmış Pelerin", "parts": ["body", "trim", "gold"] },
+    { "v": 1, "name": "Yakalı Pelerin", "parts": ["body", "trim", "gold"] },
+    { "v": 2, "name": "Rulo Pelerin", "parts": ["body", "trim", "leather", "gold"] },
+    { "v": 3, "name": "İkiye Katlı Pelerin", "parts": ["body", "trim", "gold"] },
+    { "v": 4, "name": "Üçgen Katlı Pelerin", "parts": ["body", "trim", "gold"] },
+    { "v": 5, "name": "Sivri Etekli Pelerin", "parts": ["body", "trim", "gold"] },
+    { "v": 6, "name": "Kapüşonlu Pelerin", "parts": ["body", "trim", "gold"] },
+    { "v": 7, "name": "Zincirli Kısa Pelerin", "parts": ["body", "trim", "gold"] }
+  ]
+}

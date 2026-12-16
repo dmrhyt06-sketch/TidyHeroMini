@@ -1,0 +1,16 @@
+{
+  "family": "energy_bow",
+  "category": "Bow",
+  "rooms": ["armory", "training"],
+  "heroGear": true,
+  "variants": [
+    { "v": 0, "name": "Recurve Bow", "parts": ["body", "white", "leather", "gold"] },
+    { "v": 1, "name": "Longbow", "parts": ["body", "white", "leather", "steel"] },
+    { "v": 2, "name": "Compound Bow", "parts": ["body", "white", "dark", "steel"] },
+    { "v": 3, "name": "Energy Bow", "parts": ["body", "glowCyan", "dark", "steel"] },
+    { "v": 4, "name": "Winged Bow", "parts": ["body", "white", "leather", "gold"] },
+    { "v": 5, "name": "Crescent Bow", "parts": ["body", "glowYellow", "leather", "gold"] },
+    { "v": 6, "name": "Quiver of Arrows", "parts": ["body", "lightWood", "leather", "gold"] },
+    { "v": 7, "name": "Short Bow with Arrows", "parts": ["body", "white", "leather", "steel"] }
+  ]
+}

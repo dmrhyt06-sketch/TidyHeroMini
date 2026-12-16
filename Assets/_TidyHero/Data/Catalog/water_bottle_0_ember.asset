@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d423e41d99c20c04ab324872ba5ed66e, type: 3}
+  m_Name: water_bottle_0_ember
+  m_EditorClassIdentifier: TidyHero.Runtime::TidyHero.Tidy.TidyItemDefinition
+  itemId: water_bottle_0_ember
+  displayName: Sports Bottle
+  owner: 1
+  description: 
+  category: Water Bottle
+  family: water_bottle
+  rooms:
+  - training
+  heroGear: 0
+  meshes:
+  - {fileID: -8670151273213183110, guid: a6d8b5153ea813640b7ba2e0948f349c, type: 3}
+  - {fileID: -8670151273213183110, guid: 1f4f0836a6b4bc9429a1f9071ed036c4, type: 3}
+  - {fileID: -8670151273213183110, guid: 166c3311f93afff43abf1733af8bd30f, type: 3}
+  materials:
+  - {fileID: 2100000, guid: 43a3141f6042400438da2fdbb27dd279, type: 2}
+  - {fileID: 2100000, guid: 25fe60ac0c78d0a4e9e8bfe2adedce0b, type: 2}
+  - {fileID: 2100000, guid: ba7e422703106ca46bd26a494aa58ec2, type: 2}
+  bounds:
+    m_Center: {x: 0, y: 0.100375004, z: -0.0011840016}
+    m_Extent: {x: 0.03816, y: 0.100375004, z: 0.040473998}

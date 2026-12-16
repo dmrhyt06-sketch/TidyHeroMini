@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d423e41d99c20c04ab324872ba5ed66e, type: 3}
+  m_Name: war_hammer_1_ember
+  m_EditorClassIdentifier: TidyHero.Runtime::TidyHero.Tidy.TidyItemDefinition
+  itemId: war_hammer_1_ember
+  displayName: Geode Hammer
+  owner: 1
+  description: 
+  category: Hammer
+  family: war_hammer
+  rooms:
+  - armory
+  heroGear: 1
+  meshes:
+  - {fileID: -8670151273213183110, guid: 08a00d464a5f5eb4784012b539d2bb7a, type: 3}
+  - {fileID: -8670151273213183110, guid: a354715d083f018469b016d8b5995a73, type: 3}
+  - {fileID: -8670151273213183110, guid: 989206462282146419f035809795d4d9, type: 3}
+  - {fileID: -8670151273213183110, guid: 493c41fec293dc842ad3082140660b2b, type: 3}
+  materials:
+  - {fileID: 2100000, guid: 43a3141f6042400438da2fdbb27dd279, type: 2}
+  - {fileID: 2100000, guid: 05e3f382b87aea147b360f6afa53255d, type: 2}
+  - {fileID: 2100000, guid: df22227431266ee418b6a0194f56f5cb, type: 2}
+  - {fileID: 2100000, guid: cec39e7a41f98a04f8ad5bca87204ffb, type: 2}
+  bounds:
+    m_Center: {x: 0, y: 0.26074007, z: 0}
+    m_Extent: {x: 0.10083776, y: 0.25975993, z: 0.07325981}

@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d423e41d99c20c04ab324872ba5ed66e, type: 3}
+  m_Name: power_core_6_tide
+  m_EditorClassIdentifier: TidyHero.Runtime::TidyHero.Tidy.TidyItemDefinition
+  itemId: power_core_6_tide
+  displayName: Power Brick Battery
+  owner: 2
+  description: 
+  category: Battery
+  family: power_core
+  rooms:
+  - lab
+  heroGear: 1
+  meshes:
+  - {fileID: -8670151273213183110, guid: baa1850a6595b2a4b9eff64d96300523, type: 3}
+  - {fileID: -8670151273213183110, guid: 5c60db00c1489394ba91b32eef0ee4ee, type: 3}
+  - {fileID: -8670151273213183110, guid: cf8857f38d2e0134d988e5393eee8eea, type: 3}
+  - {fileID: -8670151273213183110, guid: d4fe88b9df00c0842af8caa428eb073e, type: 3}
+  materials:
+  - {fileID: 2100000, guid: eabb7a763d1a3594dbb5237a5af1e1d8, type: 2}
+  - {fileID: 2100000, guid: 4f423f9cdf5be124ebef1e451c24c0d6, type: 2}
+  - {fileID: 2100000, guid: ba7e422703106ca46bd26a494aa58ec2, type: 2}
+  - {fileID: 2100000, guid: 123c613459640dc4b98008682869a765, type: 2}
+  bounds:
+    m_Center: {x: 0.00037500262, y: 0.0306, z: 0.00000012665987}
+    m_Extent: {x: 0.080375, y: 0.030700002, z: 0.043099537}

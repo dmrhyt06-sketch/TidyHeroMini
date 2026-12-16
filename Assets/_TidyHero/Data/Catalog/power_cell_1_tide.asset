@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d423e41d99c20c04ab324872ba5ed66e, type: 3}
+  m_Name: power_cell_1_tide
+  m_EditorClassIdentifier: TidyHero.Runtime::TidyHero.Tidy.TidyItemDefinition
+  itemId: power_cell_1_tide
+  displayName: Lab Microscope
+  owner: 2
+  description: 
+  category: Microscope
+  family: power_cell
+  rooms:
+  - lab
+  heroGear: 0
+  meshes:
+  - {fileID: -8670151273213183110, guid: f6344612a24064c4fb55caa8abcd845b, type: 3}
+  - {fileID: -8670151273213183110, guid: 09556bc300bbe75449da187090800b40, type: 3}
+  - {fileID: -8670151273213183110, guid: 4bce9963692197641966e15c25a18767, type: 3}
+  - {fileID: -8670151273213183110, guid: 7c0dff3687ead844b896653f08a9e2b6, type: 3}
+  materials:
+  - {fileID: 2100000, guid: eabb7a763d1a3594dbb5237a5af1e1d8, type: 2}
+  - {fileID: 2100000, guid: ba7e422703106ca46bd26a494aa58ec2, type: 2}
+  - {fileID: 2100000, guid: 6adc2671552586041acf2fcf6521ab26, type: 2}
+  - {fileID: 2100000, guid: 9cbe7b5061054154c979266b4a8602a4, type: 2}
+  bounds:
+    m_Center: {x: 0.009999998, y: 0.1579874, z: 0}
+    m_Extent: {x: 0.095, y: 0.1579874, z: 0.065}

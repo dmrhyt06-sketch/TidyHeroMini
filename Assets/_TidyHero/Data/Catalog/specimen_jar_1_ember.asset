@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d423e41d99c20c04ab324872ba5ed66e, type: 3}
+  m_Name: specimen_jar_1_ember
+  m_EditorClassIdentifier: TidyHero.Runtime::TidyHero.Tidy.TidyItemDefinition
+  itemId: specimen_jar_1_ember
+  displayName: Tentacle Jar
+  owner: 1
+  description: 
+  category: Creature Jar
+  family: specimen_jar
+  rooms:
+  - lab
+  heroGear: 1
+  meshes:
+  - {fileID: -8670151273213183110, guid: f388e05bcc33db04aa590a37fb57c13c, type: 3}
+  - {fileID: -8670151273213183110, guid: 4445be655d4f6ba41b90a0b0679c7c49, type: 3}
+  - {fileID: -8670151273213183110, guid: c914e85eae0c97c4ba71bba0f7858a36, type: 3}
+  - {fileID: -8670151273213183110, guid: d4f00b7c5df844c4bb006df20012ed38, type: 3}
+  materials:
+  - {fileID: 2100000, guid: 4ccc3c370ed12914ea0ba984fb3e0249, type: 2}
+  - {fileID: 2100000, guid: 6adc2671552586041acf2fcf6521ab26, type: 2}
+  - {fileID: 2100000, guid: 43a3141f6042400438da2fdbb27dd279, type: 2}
+  - {fileID: 2100000, guid: 43cfa7777feda8247a83ec27a5f19a7d, type: 2}
+  bounds:
+    m_Center: {x: 0, y: 0.135, z: 0}
+    m_Extent: {x: 0.0783706, y: 0.13560002, z: 0.0783706}

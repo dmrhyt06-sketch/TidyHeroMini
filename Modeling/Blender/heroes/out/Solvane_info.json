@@ -1,0 +1,21 @@
+{
+ "name": "Solvane",
+ "tris": 35690,
+ "verts": 18050,
+ "swatches": [
+  "under",
+  "skin",
+  "armour",
+  "gold2",
+  "sun",
+  "violet",
+  "vdark",
+  "tabard",
+  "hair",
+  "eyes",
+  "mouth",
+  "teal",
+  "tealin"
+ ],
+ "bones": 39
+}

@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d423e41d99c20c04ab324872ba5ed66e, type: 3}
+  m_Name: energy_bow_4_tide
+  m_EditorClassIdentifier: TidyHero.Runtime::TidyHero.Tidy.TidyItemDefinition
+  itemId: energy_bow_4_tide
+  displayName: Winged Bow
+  owner: 2
+  description: 
+  category: Bow
+  family: energy_bow
+  rooms:
+  - armory
+  heroGear: 1
+  meshes:
+  - {fileID: -8670151273213183110, guid: 3c5177ecedd85ec4792ef7e01bf63bdf, type: 3}
+  - {fileID: -8670151273213183110, guid: d87234d75af07a74b9fb038cbbcbe429, type: 3}
+  - {fileID: -8670151273213183110, guid: c4a1962bc0f87cc4ab091393996afa20, type: 3}
+  - {fileID: -8670151273213183110, guid: 966b9da45ee112a4480b5852af3a8aea, type: 3}
+  materials:
+  - {fileID: 2100000, guid: eabb7a763d1a3594dbb5237a5af1e1d8, type: 2}
+  - {fileID: 2100000, guid: 8210d876807679f4aa5466c079c40216, type: 2}
+  - {fileID: 2100000, guid: cec39e7a41f98a04f8ad5bca87204ffb, type: 2}
+  - {fileID: 2100000, guid: 1a189999c9e5723458285c520d1b1719, type: 2}
+  bounds:
+    m_Center: {x: 0, y: 0.014999999, z: 0.0468418}
+    m_Extent: {x: 0.47499284, y: 0.02145, z: 0.14027819}

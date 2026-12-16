@@ -1,0 +1,13 @@
+{
+  "family": "specimen_jar",
+  "category": "Creature Jar",
+  "rooms": ["lab"],
+  "heroGear": true,
+  "variants": [
+    { "v": 0, "name": "Eyeball Jar", "parts": ["glassClear", "bioMint", "body", "trim", "suitDark"] },
+    { "v": 1, "name": "Tentacle Jar", "parts": ["glassClear", "bioMint", "body", "suitDark"] },
+    { "v": 2, "name": "Brain Jar", "parts": ["glassClear", "bioMint", "body", "suitDark"] },
+    { "v": 3, "name": "Sprout Jar", "parts": ["glassClear", "bioMint", "body", "suitDark"] },
+    { "v": 4, "name": "Gloop Jar", "parts": ["glassClear", "bioMint", "body"] }
+  ]
+}

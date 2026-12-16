@@ -1,0 +1,22 @@
+[
+  { "family": "round_shield",   "name": "Shield",            "room": "armory",   "fixture": "fx_shield_rack",    "variants": [0, 1, 2, 3, 4] },
+  { "family": "polearm",        "name": "Spears",           "room": "armory",   "fixture": "fx_polearm_rack",   "variants": [7, 2, 0, 6, 1], "altFamily": "blade", "altOwners": ["ember", "spark", "team"], "altFixture": "fx_sword_rack", "altName": "Swords" },
+  { "family": "war_hammer",     "name": "Hammer",             "room": "armory",   "fixture": "fx_hammer_rack",    "variants": [7, 6, 0, 1, 3] },
+  { "family": "throwing_blade", "name": "Throwing Blade",   "room": "armory",   "fixture": "fx_blade_board",    "variants": [1, 2, 5, 3, 0] },
+  { "family": "power_gauntlet", "name": "Power Gauntlet",      "room": "armory",   "fixture": "fx_gauntlet_stand", "variants": [1, 7, 0, 3, 5] },
+  { "family": "energy_bow",     "name": "Bows",              "room": "armory",   "fixture": "fx_bow_rail",       "variants": [5, 4, 3, 0, 1], "altFamily": "blaster", "altOwners": ["ember", "spark", "team"], "altFixture": "fx_gun_rack", "altName": "Blasters" },
+  { "family": "wrist_launcher", "name": "Wrist Launcher",          "room": "armory",   "fixture": "fx_launcher_tray",  "variants": [7, 4, 0, 5, 1] },
+  { "family": "dumbbell",       "name": "Dumbbell",            "room": "training", "fixture": "fx_dumbbell_rack",  "variants": [0, 1, 2, 3, 4] },
+  { "family": "kettlebell",     "name": "Kettlebell",        "room": "training", "fixture": "fx_kettlebell_rack","variants": [0, 1, 2, 3, 4] },
+  { "family": "weight_plate",   "name": "Weight Plate",     "room": "training", "fixture": "fx_plate_tree",     "variants": [0, 1, 2, 3, 4] },
+  { "family": "medicine_ball",  "name": "Medicine Ball",       "room": "training", "fixture": "fx_ball_rack",      "variants": [0, 1, 2, 3, 4] },
+  { "family": "baton_staff",    "name": "Training Staff",  "room": "training", "fixture": "fx_staff_rack",     "variants": [0, 6, 5, 1, 2] },
+  { "family": "water_bottle",   "name": "Water Bottle",            "room": "training", "fixture": "fx_bottle_cubby",   "variants": [2, 4, 0, 6, 1] },
+  { "family": "power_cell",     "name": "Microscope",    "room": "lab",      "fixture": "fx_cell_dock",      "variants": [3, 4, 0, 2, 1] },
+  { "family": "power_core",     "name": "Battery",        "room": "lab",      "fixture": "fx_core_panel",     "variants": [5, 0, 1, 6, 2] },
+  { "family": "serum_vial",     "name": "Serum Vial",        "room": "lab",      "fixture": "fx_vial_rack",      "variants": [11, 10, 9, 7, 8] },
+  { "family": "gadget_capsule", "name": "Gadget Capsule",      "room": "lab",      "fixture": "fx_capsule_tray",   "variants": [2, 6, 4, 5, 0] },
+  { "family": "energy_crystal", "name": "Energy Crystal",   "room": "lab",      "fixture": "fx_crystal_steps",  "variants": [0, 1, 2, 3, 4] },
+  { "family": "specimen_jar",   "name": "Specimen Jar",   "room": "lab",      "fixture": "fx_jar_shelf",      "variants": [0, 1, 2, 3, 4] },
+  { "family": "data_disc",      "name": "Data Disc",        "room": "lab",      "fixture": "fx_disc_rack",      "variants": [0, 1, 2, 3, 4] }
+]

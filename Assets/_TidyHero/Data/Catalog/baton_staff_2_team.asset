@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d423e41d99c20c04ab324872ba5ed66e, type: 3}
+  m_Name: baton_staff_2_team
+  m_EditorClassIdentifier: TidyHero.Runtime::TidyHero.Tidy.TidyItemDefinition
+  itemId: baton_staff_2_team
+  displayName: Telescopic Staff
+  owner: 0
+  description: 
+  category: Staff
+  family: baton_staff
+  rooms:
+  - training
+  heroGear: 1
+  meshes:
+  - {fileID: -8670151273213183110, guid: 7a8e5fb7ee8b189458f4b6b16dcc8462, type: 3}
+  - {fileID: -8670151273213183110, guid: 257b5f3fc01bfc74783bc552e71de591, type: 3}
+  - {fileID: -8670151273213183110, guid: 608f44a8c3e89064db04318d7fb6f8d1, type: 3}
+  - {fileID: -8670151273213183110, guid: d25b9b59f79d1364586ea4211f30305b, type: 3}
+  materials:
+  - {fileID: 2100000, guid: bc0a682e54025f6448c7bdec995a0fdb, type: 2}
+  - {fileID: 2100000, guid: ba7e422703106ca46bd26a494aa58ec2, type: 2}
+  - {fileID: 2100000, guid: fb61a7dc8ca92484bb7e96467986da87, type: 2}
+  - {fileID: 2100000, guid: 123c613459640dc4b98008682869a765, type: 2}
+  bounds:
+    m_Center: {x: 0, y: 0.022389252, z: 0}
+    m_Extent: {x: 0.549, y: 0.02298418, z: 0.022368364}

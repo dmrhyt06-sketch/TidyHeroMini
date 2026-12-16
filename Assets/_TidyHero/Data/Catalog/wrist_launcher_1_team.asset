@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d423e41d99c20c04ab324872ba5ed66e, type: 3}
+  m_Name: wrist_launcher_1_team
+  m_EditorClassIdentifier: TidyHero.Runtime::TidyHero.Tidy.TidyItemDefinition
+  itemId: wrist_launcher_1_team
+  displayName: Cartridge Bracer
+  owner: 0
+  description: 
+  category: Wrist Launcher
+  family: wrist_launcher
+  rooms:
+  - armory
+  heroGear: 1
+  meshes:
+  - {fileID: -8670151273213183110, guid: c2858c9d53c5b7744972b1ccc484fb07, type: 3}
+  - {fileID: -8670151273213183110, guid: a36f37df12f40cd4dac588c99ff03bb6, type: 3}
+  - {fileID: -8670151273213183110, guid: 7142e12279d0ebe439f2fc6e7976a103, type: 3}
+  - {fileID: -8670151273213183110, guid: 6a9aaa9255c1f8b4f800516995fe7632, type: 3}
+  materials:
+  - {fileID: 2100000, guid: bc0a682e54025f6448c7bdec995a0fdb, type: 2}
+  - {fileID: 2100000, guid: 28296dab28f342e41a3713e5b76c7812, type: 2}
+  - {fileID: 2100000, guid: 50edbf3e98ab852478727ce29f05b323, type: 2}
+  - {fileID: 2100000, guid: fb61a7dc8ca92484bb7e96467986da87, type: 2}
+  bounds:
+    m_Center: {x: 0, y: 0.06, z: -0.007949252}
+    m_Extent: {x: 0.050350003, y: 0.06, z: 0.058299247}

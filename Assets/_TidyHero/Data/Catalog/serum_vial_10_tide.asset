@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d423e41d99c20c04ab324872ba5ed66e, type: 3}
+  m_Name: serum_vial_10_tide
+  m_EditorClassIdentifier: TidyHero.Runtime::TidyHero.Tidy.TidyItemDefinition
+  itemId: serum_vial_10_tide
+  displayName: Spouted Beaker
+  owner: 2
+  description: 
+  category: Bubbling Flask
+  family: serum_vial
+  rooms:
+  - lab
+  heroGear: 0
+  meshes:
+  - {fileID: -8670151273213183110, guid: 683e55874700c174199aa3dfd52486cc, type: 3}
+  - {fileID: -8670151273213183110, guid: 60f6ccd9373a03e41995c928559785b5, type: 3}
+  - {fileID: -8670151273213183110, guid: d6f66dfcac4d8d845bf27f6f131515e0, type: 3}
+  - {fileID: -8670151273213183110, guid: b8f320d2b65209940bd0d651e4908ac3, type: 3}
+  materials:
+  - {fileID: 2100000, guid: 4ccc3c370ed12914ea0ba984fb3e0249, type: 2}
+  - {fileID: 2100000, guid: eabb7a763d1a3594dbb5237a5af1e1d8, type: 2}
+  - {fileID: 2100000, guid: 84e7a6a862de31e49b0b4f7b8bcb7e2b, type: 2}
+  - {fileID: 2100000, guid: 64f5d825b4628144397e87dbab405989, type: 2}
+  bounds:
+    m_Center: {x: 0, y: 0.069259085, z: -0.006084904}
+    m_Extent: {x: 0.042949565, y: 0.069709085, z: 0.04903447}

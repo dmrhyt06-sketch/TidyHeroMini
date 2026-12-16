@@ -1,0 +1,16 @@
+{
+  "family": "hero_boots",
+  "category": "Bot",
+  "rooms": ["costume", "training"],
+  "heroGear": true,
+  "variants": [
+    { "v": 0, "name": "Uzun Konçlu Bot", "parts": ["body", "trim", "dark"] },
+    { "v": 1, "name": "Kısa Bot", "parts": ["body", "dark", "trim", "steel"] },
+    { "v": 2, "name": "Zırhlı Bot", "parts": ["body", "dark", "steel", "trim"] },
+    { "v": 3, "name": "Roket Bot", "parts": ["body", "dark", "steel", "glowGold"] },
+    { "v": 4, "name": "Kanatlı Bot", "parts": ["body", "dark", "trim"] },
+    { "v": 5, "name": "Süzülen Bot", "parts": ["body", "dark", "glowCyan", "trim"] },
+    { "v": 6, "name": "Alev Konçlu Bot", "parts": ["body", "trim", "dark"] },
+    { "v": 7, "name": "Tokalı Kalın Tabanlı Bot", "parts": ["body", "dark", "trim", "gold"] }
+  ]
+}

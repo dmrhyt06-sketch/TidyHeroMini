@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d423e41d99c20c04ab324872ba5ed66e, type: 3}
+  m_Name: power_gauntlet_3_ember
+  m_EditorClassIdentifier: TidyHero.Runtime::TidyHero.Tidy.TidyItemDefinition
+  itemId: power_gauntlet_3_ember
+  displayName: Wildspike Glove
+  owner: 1
+  description: 
+  category: Power Gauntlet
+  family: power_gauntlet
+  rooms:
+  - armory
+  heroGear: 1
+  meshes:
+  - {fileID: -8670151273213183110, guid: c36a17d342c5447409518303cb3649da, type: 3}
+  - {fileID: -8670151273213183110, guid: 708efcba122802a47a3ee0defb3a087d, type: 3}
+  - {fileID: -8670151273213183110, guid: 2decd273eff1e1e4f875707420c85083, type: 3}
+  materials:
+  - {fileID: 2100000, guid: 43a3141f6042400438da2fdbb27dd279, type: 2}
+  - {fileID: 2100000, guid: 25fe60ac0c78d0a4e9e8bfe2adedce0b, type: 2}
+  - {fileID: 2100000, guid: 05e3f382b87aea147b360f6afa53255d, type: 2}
+  bounds:
+    m_Center: {x: 0.0021157041, y: 0.13679993, z: -0.010141581}
+    m_Extent: {x: 0.07258708, y: 0.13739991, z: 0.059697144}

@@ -1,0 +1,15 @@
+{
+  "family": "baton_staff",
+  "category": "Staff",
+  "rooms": ["armory", "training"],
+  "heroGear": true,
+  "variants": [
+    { "v": 0, "name": "Short Baton", "parts": ["body", "leather", "steel", "trim"] },
+    { "v": 1, "name": "Escrima Stick Pair", "parts": ["body", "leather", "trim"] },
+    { "v": 2, "name": "Telescopic Staff", "parts": ["body", "steel", "trim", "glowCyan"] },
+    { "v": 3, "name": "Training Sword", "parts": ["trim", "body", "leather", "gold"] },
+    { "v": 4, "name": "Tonfa", "parts": ["body", "leather", "metal"] },
+    { "v": 5, "name": "Bo Staff Section", "parts": ["body", "steel", "trim"] },
+    { "v": 6, "name": "Shock Baton", "parts": ["body", "dark", "steel", "glowCyan"] }
+  ]
+}

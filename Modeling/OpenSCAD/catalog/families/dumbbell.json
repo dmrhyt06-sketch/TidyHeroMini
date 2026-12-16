@@ -1,0 +1,13 @@
+{
+  "family": "dumbbell",
+  "category": "Dumbbell",
+  "rooms": ["training"],
+  "heroGear": true,
+  "variants": [
+    { "v": 0, "name": "5 kg Dumbbell", "parts": ["body", "trim", "steel"] },
+    { "v": 1, "name": "10 kg Dumbbell", "parts": ["body", "trim", "steel"] },
+    { "v": 2, "name": "15 kg Dumbbell", "parts": ["body", "trim", "steel"] },
+    { "v": 3, "name": "20 kg Dumbbell", "parts": ["body", "trim", "steel"] },
+    { "v": 4, "name": "25 kg Dumbbell", "parts": ["body", "trim", "steel"] }
+  ]
+}

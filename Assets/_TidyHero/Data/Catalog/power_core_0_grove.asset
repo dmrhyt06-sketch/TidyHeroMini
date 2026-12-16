@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d423e41d99c20c04ab324872ba5ed66e, type: 3}
+  m_Name: power_core_0_grove
+  m_EditorClassIdentifier: TidyHero.Runtime::TidyHero.Tidy.TidyItemDefinition
+  itemId: power_core_0_grove
+  displayName: Hex Cell Battery
+  owner: 3
+  description: 
+  category: Battery
+  family: power_core
+  rooms:
+  - lab
+  heroGear: 1
+  meshes:
+  - {fileID: -8670151273213183110, guid: 348d0f6fd09dcb74a95f6b494f419ed7, type: 3}
+  - {fileID: -8670151273213183110, guid: 2ff2c889793007f4b94dc5a5f7a639a9, type: 3}
+  - {fileID: -8670151273213183110, guid: 804d0fc549e34424bb72d4da474fd8a2, type: 3}
+  - {fileID: -8670151273213183110, guid: 2196b4c6faa68f54a9ef1acb2b92dbdc, type: 3}
+  materials:
+  - {fileID: 2100000, guid: c0d748f83cc2a1447ae08a748aea75c7, type: 2}
+  - {fileID: 2100000, guid: 82271e9977c63aa4babcb4f72c709a9c, type: 2}
+  - {fileID: 2100000, guid: ba7e422703106ca46bd26a494aa58ec2, type: 2}
+  - {fileID: 2100000, guid: 123c613459640dc4b98008682869a765, type: 2}
+  bounds:
+    m_Center: {x: -0.00049999356, y: 0.04088813, z: 0}
+    m_Extent: {x: 0.09125, y: 0.044086203, z: 0.049519613}

@@ -1,0 +1,16 @@
+{
+  "family": "round_shield",
+  "category": "Shield",
+  "rooms": ["armory", "training", "costume"],
+  "heroGear": true,
+  "variants": [
+    { "v": 0, "name": "Flame Crest Shield", "parts": ["body", "trim", "gold", "steel"] },
+    { "v": 1, "name": "Wave Crest Shield", "parts": ["body", "trim", "steel", "suitDark"] },
+    { "v": 2, "name": "Leaf Crest Shield", "parts": ["body", "trim", "gold"] },
+    { "v": 3, "name": "Geode Shield", "parts": ["body", "bodyGlow", "stoneGrey", "leather"] },
+    { "v": 4, "name": "Hexagon Shield", "parts": ["body", "trim", "steel"] },
+    { "v": 5, "name": "Sun Shield", "parts": ["body", "trim", "gold"] },
+    { "v": 6, "name": "Small Studded Shield", "parts": ["body", "trim", "steel"] },
+    { "v": 7, "name": "Wide Chevron Shield", "parts": ["body", "trim", "gold", "dark"] }
+  ]
+}

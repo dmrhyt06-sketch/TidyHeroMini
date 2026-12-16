@@ -1,0 +1,21 @@
+{
+ "name": "Ember",
+ "tris": 39133,
+ "verts": 19679,
+ "swatches": [
+  "suit",
+  "cowl",
+  "flame",
+  "deep",
+  "ember",
+  "pad",
+  "strap",
+  "embl",
+  "frame",
+  "lens",
+  "scarf",
+  "scarf2",
+  "tip"
+ ],
+ "bones": 39
+}

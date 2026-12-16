@@ -1,0 +1,14 @@
+{
+  "family": "mug",
+  "category": "Kupa",
+  "rooms": ["lounge", "briefing", "reception"],
+  "heroGear": false,
+  "variants": [
+    { "v": 0, "name": "Düz Kupa", "parts": ["body", "trim"] },
+    { "v": 1, "name": "Geniş Ağızlı Kupa", "parts": ["body", "trim"] },
+    { "v": 2, "name": "Alçak Kupa", "parts": ["body", "trim"] },
+    { "v": 3, "name": "Uzun Kupa", "parts": ["body", "trim"] },
+    { "v": 4, "name": "Kulpsuz Bardak", "parts": ["body", "trim"] },
+    { "v": 5, "name": "Geniş Kase Kupa", "parts": ["body", "trim"] }
+  ]
+}

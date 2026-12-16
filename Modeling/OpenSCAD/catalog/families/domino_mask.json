@@ -1,0 +1,16 @@
+{
+  "family": "domino_mask",
+  "category": "Maske",
+  "rooms": ["costume", "lounge"],
+  "heroGear": true,
+  "variants": [
+    { "v": 0, "name": "Göz Maskesi", "parts": ["body", "dark"] },
+    { "v": 1, "name": "Köşeli Maske", "parts": ["body", "white"] },
+    { "v": 2, "name": "Kanatlı Maske", "parts": ["body", "trim"] },
+    { "v": 3, "name": "Alev Kenarlı Maske", "parts": ["body", "trim"] },
+    { "v": 4, "name": "Dalga Kenarlı Maske", "parts": ["body", "trim", "dark"] },
+    { "v": 5, "name": "Yarım Yüz Maskesi", "parts": ["body", "trim"] },
+    { "v": 6, "name": "Şerit Vizör Maske", "parts": ["body", "glowCyan", "dark"] },
+    { "v": 7, "name": "Yaprak Maske", "parts": ["body", "trim"] }
+  ]
+}

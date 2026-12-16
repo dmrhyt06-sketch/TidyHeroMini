@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d423e41d99c20c04ab324872ba5ed66e, type: 3}
+  m_Name: gadget_capsule_0_tide
+  m_EditorClassIdentifier: TidyHero.Runtime::TidyHero.Tidy.TidyItemDefinition
+  itemId: gadget_capsule_0_tide
+  displayName: 6-Tube Rack
+  owner: 2
+  description: 
+  category: Test Tube Rack
+  family: gadget_capsule
+  rooms:
+  - lab
+  heroGear: 0
+  meshes:
+  - {fileID: -8670151273213183110, guid: 9fb70790149043049b865bf10730a480, type: 3}
+  - {fileID: -8670151273213183110, guid: be2252ad8d39cc94eb07b015a1a2be63, type: 3}
+  - {fileID: -8670151273213183110, guid: 13246b41015cd3a45bdbde0738d206e2, type: 3}
+  - {fileID: -8670151273213183110, guid: 67fb39bc2d0fb2844b241404ad1ebf53, type: 3}
+  materials:
+  - {fileID: 2100000, guid: 4ccc3c370ed12914ea0ba984fb3e0249, type: 2}
+  - {fileID: 2100000, guid: eabb7a763d1a3594dbb5237a5af1e1d8, type: 2}
+  - {fileID: 2100000, guid: 64f5d825b4628144397e87dbab405989, type: 2}
+  - {fileID: 2100000, guid: 84e7a6a862de31e49b0b4f7b8bcb7e2b, type: 2}
+  bounds:
+    m_Center: {x: 0, y: 0.07513204, z: 0}
+    m_Extent: {x: 0.093, y: 0.07513204, z: 0.025}

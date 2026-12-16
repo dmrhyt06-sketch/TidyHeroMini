@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d423e41d99c20c04ab324872ba5ed66e, type: 3}
+  m_Name: power_core_2_ember
+  m_EditorClassIdentifier: TidyHero.Runtime::TidyHero.Tidy.TidyItemDefinition
+  itemId: power_core_2_ember
+  displayName: Big Cell Battery
+  owner: 1
+  description: 
+  category: Battery
+  family: power_core
+  rooms:
+  - lab
+  heroGear: 1
+  meshes:
+  - {fileID: -8670151273213183110, guid: 2240c6f740cdfba4f9d969f888bde228, type: 3}
+  - {fileID: -8670151273213183110, guid: 89fc669067f8b7f4b94a6b5a3b000f48, type: 3}
+  - {fileID: -8670151273213183110, guid: 9e0cc68b8e029f543baa2326aadacbf6, type: 3}
+  - {fileID: -8670151273213183110, guid: 9f51556d37a62a749addbb28c1692a2a, type: 3}
+  materials:
+  - {fileID: 2100000, guid: 43a3141f6042400438da2fdbb27dd279, type: 2}
+  - {fileID: 2100000, guid: 25fe60ac0c78d0a4e9e8bfe2adedce0b, type: 2}
+  - {fileID: 2100000, guid: ba7e422703106ca46bd26a494aa58ec2, type: 2}
+  - {fileID: 2100000, guid: 123c613459640dc4b98008682869a765, type: 2}
+  bounds:
+    m_Center: {x: -0.0014999956, y: 0.04429615, z: 0}
+    m_Extent: {x: 0.10024999, y: 0.047003847, z: 0.0457077}

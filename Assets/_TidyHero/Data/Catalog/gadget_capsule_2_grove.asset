@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d423e41d99c20c04ab324872ba5ed66e, type: 3}
+  m_Name: gadget_capsule_2_grove
+  m_EditorClassIdentifier: TidyHero.Runtime::TidyHero.Tidy.TidyItemDefinition
+  itemId: gadget_capsule_2_grove
+  displayName: 2-Tube Clip Stand
+  owner: 3
+  description: 
+  category: Test Tube Rack
+  family: gadget_capsule
+  rooms:
+  - lab
+  heroGear: 0
+  meshes:
+  - {fileID: -8670151273213183110, guid: 10610a9c3c75e6147b6e30d63f72bf40, type: 3}
+  - {fileID: -8670151273213183110, guid: 88ef68261b0e6a54f914126a14558cd7, type: 3}
+  - {fileID: -8670151273213183110, guid: 4e9e3da3698c98441ada20e946502752, type: 3}
+  - {fileID: -8670151273213183110, guid: 6b0f85b61427b4942b772b331f659096, type: 3}
+  materials:
+  - {fileID: 2100000, guid: 4ccc3c370ed12914ea0ba984fb3e0249, type: 2}
+  - {fileID: 2100000, guid: c0d748f83cc2a1447ae08a748aea75c7, type: 2}
+  - {fileID: 2100000, guid: 64f5d825b4628144397e87dbab405989, type: 2}
+  - {fileID: 2100000, guid: 84e7a6a862de31e49b0b4f7b8bcb7e2b, type: 2}
+  bounds:
+    m_Center: {x: 0, y: 0.057882033, z: 0}
+    m_Extent: {x: 0.041999996, y: 0.057882033, z: 0.023999996}

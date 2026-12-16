@@ -1,0 +1,13 @@
+{
+  "family": "energy_crystal",
+  "category": "Energy Crystal",
+  "rooms": ["lab"],
+  "heroGear": true,
+  "variants": [
+    { "v": 0, "name": "Spire Energy Crystal", "parts": ["bodyGlow", "trim", "steel", "bodyCore"] },
+    { "v": 1, "name": "Crystal Cluster", "parts": ["bodyGlow", "trim", "stoneGrey", "bodyCore"] },
+    { "v": 2, "name": "Twin Energy Crystal", "parts": ["bodyGlow", "trim", "steel", "bodyCore"] },
+    { "v": 3, "name": "Crown Energy Crystal", "parts": ["bodyGlow", "trim", "steel", "bodyCore"] },
+    { "v": 4, "name": "Cut Gem Energy Crystal", "parts": ["bodyGlow", "trim", "steel", "bodyCore"] }
+  ]
+}

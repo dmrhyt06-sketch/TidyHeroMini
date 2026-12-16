@@ -1,0 +1,21 @@
+{
+ "name": "Team",
+ "tris": 32458,
+ "verts": 16433,
+ "swatches": [
+  "suit",
+  "skin",
+  "dark",
+  "gold",
+  "embl",
+  "mask",
+  "lens",
+  "brow",
+  "mouth",
+  "teeth",
+  "hair",
+  "capeout",
+  "capein"
+ ],
+ "bones": 39
+}

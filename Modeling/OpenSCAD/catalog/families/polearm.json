@@ -1,0 +1,16 @@
+﻿{
+  "family": "polearm",
+  "category": "Spear",
+  "rooms": ["armory", "training"],
+  "heroGear": true,
+  "variants": [
+    { "v": 0, "name": "Wavebreak Trident", "parts": ["body", "steel", "steel_2", "trim", "leather", "bodyGlow"] },
+    { "v": 1, "name": "Leaf-Blade Spear", "parts": ["body", "steel", "steel_2", "trim", "leather"] },
+    { "v": 2, "name": "Crescent Glaive", "parts": ["body", "body_2", "steel", "steel_2", "gold", "leather", "bodyGlow"] },
+    { "v": 3, "name": "Forked Orb Staff", "parts": ["body", "gold", "leather", "glowYellow"] },
+    { "v": 4, "name": "Rope Harpoon", "parts": ["body", "steel", "fabric"] },
+    { "v": 5, "name": "Double-Tipped Spear", "parts": ["body", "steel", "leather"] },
+    { "v": 6, "name": "Hex Halberd", "parts": ["body", "body_2", "steel", "steel_2", "gold", "leather", "bodyGlow"] },
+    { "v": 7, "name": "Flame-Tip Spear", "parts": ["body", "steel", "steel_2", "gold", "leather", "bodyGlow"] }
+  ]
+}

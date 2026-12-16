@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d423e41d99c20c04ab324872ba5ed66e, type: 3}
+  m_Name: polearm_2_spark
+  m_EditorClassIdentifier: TidyHero.Runtime::TidyHero.Tidy.TidyItemDefinition
+  itemId: polearm_2_spark
+  displayName: Fangback Saber
+  owner: 4
+  description: 
+  category: Sword
+  family: polearm
+  rooms:
+  - armory
+  heroGear: 1
+  meshes:
+  - {fileID: -8670151273213183110, guid: 3e35458291229de408feaf83b2d7776b, type: 3}
+  - {fileID: -8670151273213183110, guid: fa12cd008fb6d2e4cb7815c2443be8f7, type: 3}
+  - {fileID: -8670151273213183110, guid: d2d9407f83f20b046b97761f24bfd01f, type: 3}
+  - {fileID: -8670151273213183110, guid: f33a345a0bfef0c47b7edf0b1eab0f40, type: 3}
+  - {fileID: -8670151273213183110, guid: aadf2e61fa9f3284a8e5dd2e22f7e8d7, type: 3}
+  - {fileID: -8670151273213183110, guid: d28e50898a1a8304a995afcaf1f3635a, type: 3}
+  materials:
+  - {fileID: 2100000, guid: 10e4c4c92963fb049865e18612c0abc1, type: 2}
+  - {fileID: 2100000, guid: ba7e422703106ca46bd26a494aa58ec2, type: 2}
+  - {fileID: 2100000, guid: 0fa572c075983bd4aade8ce126ba54a5, type: 2}
+  - {fileID: 2100000, guid: 43cfa7777feda8247a83ec27a5f19a7d, type: 2}
+  - {fileID: 2100000, guid: c14bcb4a1d683a64d857ee54e094f17f, type: 2}
+  - {fileID: 2100000, guid: cec39e7a41f98a04f8ad5bca87204ffb, type: 2}
+  bounds:
+    m_Center: {x: -0.0039250255, y: 0.026, z: 0}
+    m_Extent: {x: 0.533925, y: 0.0251, z: 0.080749996}

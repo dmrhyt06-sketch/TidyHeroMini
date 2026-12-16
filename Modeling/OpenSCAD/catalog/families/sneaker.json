@@ -1,0 +1,14 @@
+{
+  "family": "sneaker",
+  "category": "Ayakkabı",
+  "rooms": ["training", "costume", "hall"],
+  "heroGear": false,
+  "variants": [
+    { "v": 0, "name": "Koşu Ayakkabısı", "parts": ["body", "trim", "rubber"] },
+    { "v": 1, "name": "Basketbol Botu", "parts": ["body", "trim", "rubber"] },
+    { "v": 2, "name": "Bağcıksız Ayakkabı", "parts": ["body", "trim", "rubber"] },
+    { "v": 3, "name": "Krampon", "parts": ["body", "trim", "rubber"] },
+    { "v": 4, "name": "Terlik", "parts": ["body", "trim", "rubber"] },
+    { "v": 5, "name": "Antrenman Ayakkabısı", "parts": ["body", "trim", "rubber"] }
+  ]
+}

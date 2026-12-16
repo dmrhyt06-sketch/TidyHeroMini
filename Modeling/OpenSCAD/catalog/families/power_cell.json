@@ -1,0 +1,13 @@
+﻿{
+  "family": "power_cell",
+  "category": "Microscope",
+  "rooms": ["lab"],
+  "heroGear": false,
+  "variants": [
+    { "v": 0, "name": "Turret Microscope", "parts": ["body", "steel", "bioMint", "glass"] },
+    { "v": 1, "name": "Lab Microscope", "parts": ["body", "steel", "bioMint", "glass"] },
+    { "v": 2, "name": "Twin-Eye Microscope", "parts": ["body", "steel", "bioMint", "glass"] },
+    { "v": 3, "name": "Pocket Microscope", "parts": ["body", "steel", "bioMint", "glass"] },
+    { "v": 4, "name": "Field Microscope", "parts": ["body", "steel", "bioMint", "glass"] }
+  ]
+}

@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d423e41d99c20c04ab324872ba5ed66e, type: 3}
+  m_Name: serum_vial_7_spark
+  m_EditorClassIdentifier: TidyHero.Runtime::TidyHero.Tidy.TidyItemDefinition
+  itemId: serum_vial_7_spark
+  displayName: Round-Bottom Flask
+  owner: 4
+  description: 
+  category: Bubbling Flask
+  family: serum_vial
+  rooms:
+  - lab
+  heroGear: 0
+  meshes:
+  - {fileID: -8670151273213183110, guid: 1a60a3b7145c6b04f904285d97e79c00, type: 3}
+  - {fileID: -8670151273213183110, guid: 43a5f81e7b39c724287332322b4cd229, type: 3}
+  - {fileID: -8670151273213183110, guid: 0281ca0f63e707946985764e131bf323, type: 3}
+  - {fileID: -8670151273213183110, guid: 4e368ee4c611b6e41b81caf172ff0ee6, type: 3}
+  materials:
+  - {fileID: 2100000, guid: 4ccc3c370ed12914ea0ba984fb3e0249, type: 2}
+  - {fileID: 2100000, guid: 10e4c4c92963fb049865e18612c0abc1, type: 2}
+  - {fileID: 2100000, guid: 84e7a6a862de31e49b0b4f7b8bcb7e2b, type: 2}
+  - {fileID: 2100000, guid: 64f5d825b4628144397e87dbab405989, type: 2}
+  bounds:
+    m_Center: {x: 0, y: 0.09331568, z: 0}
+    m_Extent: {x: 0.05044052, y: 0.09406399, z: 0.05044052}

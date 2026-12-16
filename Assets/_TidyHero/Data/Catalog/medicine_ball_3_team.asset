@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d423e41d99c20c04ab324872ba5ed66e, type: 3}
+  m_Name: medicine_ball_3_team
+  m_EditorClassIdentifier: TidyHero.Runtime::TidyHero.Tidy.TidyItemDefinition
+  itemId: medicine_ball_3_team
+  displayName: 9 kg Medicine Ball
+  owner: 0
+  description: 
+  category: Medicine Ball
+  family: medicine_ball
+  rooms:
+  - training
+  heroGear: 1
+  meshes:
+  - {fileID: -8670151273213183110, guid: 294e3fba14d72364c830d88e2d6a1f86, type: 3}
+  - {fileID: -8670151273213183110, guid: 343a3a9bd8c626042a27dbf6d59d2a6f, type: 3}
+  - {fileID: -8670151273213183110, guid: 29646b1add19f314eb64e441095489fc, type: 3}
+  materials:
+  - {fileID: 2100000, guid: bc0a682e54025f6448c7bdec995a0fdb, type: 2}
+  - {fileID: 2100000, guid: fb61a7dc8ca92484bb7e96467986da87, type: 2}
+  - {fileID: 2100000, guid: ba7e422703106ca46bd26a494aa58ec2, type: 2}
+  bounds:
+    m_Center: {x: 0, y: 0.16015, z: -0.006087661}
+    m_Extent: {x: 0.16349964, y: 0.16025, z: 0.16441232}

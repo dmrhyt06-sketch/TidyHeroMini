@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d423e41d99c20c04ab324872ba5ed66e, type: 3}
+  m_Name: energy_crystal_0_ember
+  m_EditorClassIdentifier: TidyHero.Runtime::TidyHero.Tidy.TidyItemDefinition
+  itemId: energy_crystal_0_ember
+  displayName: Spire Energy Crystal
+  owner: 1
+  description: 
+  category: Energy Crystal
+  family: energy_crystal
+  rooms:
+  - lab
+  heroGear: 1
+  meshes:
+  - {fileID: -8670151273213183110, guid: 809094bd5aade1949bb2275799a968d1, type: 3}
+  - {fileID: -8670151273213183110, guid: b736348fe0e48244c854bf72843fdaa7, type: 3}
+  - {fileID: -8670151273213183110, guid: 8ee640d72c4c9d349a91429abd7c5419, type: 3}
+  - {fileID: -8670151273213183110, guid: 450a6afc04c07f74cb2e80678e2abcbf, type: 3}
+  materials:
+  - {fileID: 2100000, guid: 05e3f382b87aea147b360f6afa53255d, type: 2}
+  - {fileID: 2100000, guid: 25fe60ac0c78d0a4e9e8bfe2adedce0b, type: 2}
+  - {fileID: 2100000, guid: ba7e422703106ca46bd26a494aa58ec2, type: 2}
+  - {fileID: 2100000, guid: 43690671e62a9a642947802313166f47, type: 2}
+  bounds:
+    m_Center: {x: -0.000000074505806, y: 0.19425, z: 0}
+    m_Extent: {x: 0.08414766, y: 0.19500001, z: 0.07346461}

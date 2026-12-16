@@ -1,0 +1,4 @@
+# build output (regenerate with build_heroes.py)
+out/*.blend
+out/*.blend1
+__pycache__/

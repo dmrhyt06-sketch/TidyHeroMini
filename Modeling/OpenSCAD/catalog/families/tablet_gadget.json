@@ -1,0 +1,15 @@
+{
+  "family": "tablet_gadget",
+  "category": "Cihaz",
+  "rooms": ["briefing", "lounge", "reception"],
+  "heroGear": false,
+  "variants": [
+    { "v": 0, "name": "Tablet", "parts": ["body", "screen", "dark"] },
+    { "v": 1, "name": "Akıllı Telefon", "parts": ["body", "screen", "dark"] },
+    { "v": 2, "name": "Telsiz", "parts": ["body", "rubber", "dark", "screen"] },
+    { "v": 3, "name": "Oyun Kumandası", "parts": ["body", "dark", "trim", "rubber"] },
+    { "v": 4, "name": "TV Kumandası", "parts": ["body", "trim", "glowRed", "rubber"] },
+    { "v": 5, "name": "Standlı Akıllı Saat", "parts": ["body", "trim", "dark", "screen"] },
+    { "v": 6, "name": "Kulaklık Kutusu", "parts": ["body", "trim", "white", "glowCyan"] }
+  ]
+}

@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d423e41d99c20c04ab324872ba5ed66e, type: 3}
+  m_Name: data_disc_1_team
+  m_EditorClassIdentifier: TidyHero.Runtime::TidyHero.Tidy.TidyItemDefinition
+  itemId: data_disc_1_team
+  displayName: Lead Box
+  owner: 0
+  description: 
+  category: Hazmat Canister
+  family: data_disc
+  rooms:
+  - lab
+  heroGear: 1
+  meshes:
+  - {fileID: -8670151273213183110, guid: 654369a210b7ef849b8ecec52b03ced5, type: 3}
+  - {fileID: -8670151273213183110, guid: 3845436fa30e4df419f61c1a5762550b, type: 3}
+  - {fileID: -8670151273213183110, guid: 314c6a025d3ae5d4ba0015302387bf44, type: 3}
+  - {fileID: -8670151273213183110, guid: d3c89567c78a67a428ee5e614f630532, type: 3}
+  materials:
+  - {fileID: 2100000, guid: bc0a682e54025f6448c7bdec995a0fdb, type: 2}
+  - {fileID: 2100000, guid: a88c2ce5eb1538147b2356b4d8c1aa22, type: 2}
+  - {fileID: 2100000, guid: 43cfa7777feda8247a83ec27a5f19a7d, type: 2}
+  - {fileID: 2100000, guid: fd12aa1d9f769c64fa6fd00ea6cf7c75, type: 2}
+  bounds:
+    m_Center: {x: 0, y: 0.096, z: -0.0006515868}
+    m_Extent: {x: 0.09745, y: 0.09645, z: 0.054098416}

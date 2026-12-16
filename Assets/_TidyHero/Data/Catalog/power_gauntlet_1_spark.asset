@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d423e41d99c20c04ab324872ba5ed66e, type: 3}
+  m_Name: power_gauntlet_1_spark
+  m_EditorClassIdentifier: TidyHero.Runtime::TidyHero.Tidy.TidyItemDefinition
+  itemId: power_gauntlet_1_spark
+  displayName: Knuckle Brawler
+  owner: 4
+  description: 
+  category: Power Gauntlet
+  family: power_gauntlet
+  rooms:
+  - armory
+  heroGear: 1
+  meshes:
+  - {fileID: -8670151273213183110, guid: 4f61450736592e44eb07eca9da059912, type: 3}
+  - {fileID: -8670151273213183110, guid: 12c694d760f51d04f9edf36a4a3bff13, type: 3}
+  - {fileID: -8670151273213183110, guid: 8fc5768816080064681436488a28ae57, type: 3}
+  - {fileID: -8670151273213183110, guid: 898a96c4eb131d04b84b4bb474ff01c7, type: 3}
+  materials:
+  - {fileID: 2100000, guid: 10e4c4c92963fb049865e18612c0abc1, type: 2}
+  - {fileID: 2100000, guid: 1a189999c9e5723458285c520d1b1719, type: 2}
+  - {fileID: 2100000, guid: 56493ea0f183719438b1cc1ccabb4fa8, type: 2}
+  - {fileID: 2100000, guid: c14bcb4a1d683a64d857ee54e094f17f, type: 2}
+  bounds:
+    m_Center: {x: 0.007350739, y: 0.1043, z: -0.0041499957}
+    m_Extent: {x: 0.069649264, y: 0.103700005, z: 0.06515}

@@ -6,6 +6,9 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/TidyMini/Scenes/GreatHall.unity
-    guid: 2639fed9b8c44b4479fef2e2a6b93ee5
-  m_configObjects: {}
+    path: Assets/_TidyHero/Scenes/Main.unity
+    guid: 7116996f1e3882f4ab7d3b0f52fb76df
+  m_configObjects:
+    com.unity.dt.app-ui: {fileID: 11400000, guid: 1b1c20d82303e4b5781c3ef50ac1449f, type: 2}
+    com.unity.input.settings: {fileID: 11400000, guid: c9031e59f7923d0448195e9f0e055f54, type: 2}
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}

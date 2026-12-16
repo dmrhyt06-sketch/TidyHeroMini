@@ -1,0 +1,16 @@
+{
+  "family": "power_gauntlet",
+  "category": "Power Gauntlet",
+  "rooms": ["armory", "costume"],
+  "heroGear": true,
+  "variants": [
+    { "v": 0, "name": "Beam Pointer Glove", "parts": ["body", "steel", "bodyGlow"] },
+    { "v": 1, "name": "Knuckle Brawler", "parts": ["body", "gold", "rubber", "trim"] },
+    { "v": 2, "name": "Core Bracer", "parts": ["body", "gold", "glowCyan"] },
+    { "v": 3, "name": "Wildspike Glove", "parts": ["body", "trim", "bodyGlow"] },
+    { "v": 4, "name": "Four-Gem Bracer", "parts": ["body", "gold", "gemYellow", "gemBlue"] },
+    { "v": 5, "name": "Flare-Cuff Glove", "parts": ["body", "trim", "gold"] },
+    { "v": 6, "name": "Energy Core Fist", "parts": ["body", "gold", "glowYellow"] },
+    { "v": 7, "name": "Rocket Fist", "parts": ["body", "steel", "trim", "bodyGlow"] }
+  ]
+}

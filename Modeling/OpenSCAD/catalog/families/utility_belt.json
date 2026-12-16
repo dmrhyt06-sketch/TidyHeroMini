@@ -1,0 +1,16 @@
+{
+  "family": "utility_belt",
+  "category": "Kemer",
+  "rooms": ["costume", "armory"],
+  "heroGear": true,
+  "variants": [
+    { "v": 0, "name": "Kapsüllü Kemer", "parts": ["body", "trim", "steel", "gold"] },
+    { "v": 1, "name": "Cepli Kemer", "parts": ["leather", "body", "trim", "steel"] },
+    { "v": 2, "name": "Kılıflı Kemer", "parts": ["body", "leather", "trim", "gold"] },
+    { "v": 3, "name": "İnce Arma Tokalı Kemer", "parts": ["body", "gold", "trim"] },
+    { "v": 4, "name": "Çift Kemer", "parts": ["body", "steel", "trim"] },
+    { "v": 5, "name": "Sarılı Kemer", "parts": ["body", "steel", "gold"] },
+    { "v": 6, "name": "Tüplü Kemer", "parts": ["body", "glowGreen", "steel"] },
+    { "v": 7, "name": "Zırhlı Kemer", "parts": ["dark", "body", "trim", "gold"] }
+  ]
+}

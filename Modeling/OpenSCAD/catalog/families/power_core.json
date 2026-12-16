@@ -1,0 +1,13 @@
+﻿{
+  "family": "power_core",
+  "category": "Battery",
+  "rooms": ["lab"],
+  "heroGear": true,
+  "variants": [
+    { "v": 0, "name": "Hex Cell Battery", "parts": ["body", "trim", "steel", "glowCyan"] },
+    { "v": 1, "name": "Twin Pack Battery", "parts": ["body", "trim", "steel", "glowCyan"] },
+    { "v": 2, "name": "Big Cell Battery", "parts": ["body", "trim", "steel", "glowCyan"] },
+    { "v": 5, "name": "Button Stack Battery", "parts": ["body", "trim", "steel", "glowCyan"] },
+    { "v": 6, "name": "Power Brick Battery", "parts": ["body", "trim", "steel", "glowCyan"] }
+  ]
+}

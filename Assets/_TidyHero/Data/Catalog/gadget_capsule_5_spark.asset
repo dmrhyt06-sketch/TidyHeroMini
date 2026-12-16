@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d423e41d99c20c04ab324872ba5ed66e, type: 3}
+  m_Name: gadget_capsule_5_spark
+  m_EditorClassIdentifier: TidyHero.Runtime::TidyHero.Tidy.TidyItemDefinition
+  itemId: gadget_capsule_5_spark
+  displayName: 5-Tube Carry Rack
+  owner: 4
+  description: 
+  category: Test Tube Rack
+  family: gadget_capsule
+  rooms:
+  - lab
+  heroGear: 0
+  meshes:
+  - {fileID: -8670151273213183110, guid: 85c3548d5e1dc9946913c1b9449f4f8c, type: 3}
+  - {fileID: -8670151273213183110, guid: ec89d498af44884469c0fc9bc2d51dba, type: 3}
+  - {fileID: -8670151273213183110, guid: 5182b9e0257fdfc42b436b99ad35d75c, type: 3}
+  - {fileID: -8670151273213183110, guid: 7f8976e3c427c764d95cd0c01134651d, type: 3}
+  materials:
+  - {fileID: 2100000, guid: 4ccc3c370ed12914ea0ba984fb3e0249, type: 2}
+  - {fileID: 2100000, guid: 10e4c4c92963fb049865e18612c0abc1, type: 2}
+  - {fileID: 2100000, guid: 64f5d825b4628144397e87dbab405989, type: 2}
+  - {fileID: 2100000, guid: 84e7a6a862de31e49b0b4f7b8bcb7e2b, type: 2}
+  bounds:
+    m_Center: {x: 0, y: 0.06963204, z: 0.0017499998}
+    m_Extent: {x: 0.08, y: 0.06963204, z: 0.02475}

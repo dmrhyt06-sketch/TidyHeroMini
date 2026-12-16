@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: CozySky
+  m_Shader: {fileID: 4800000, guid: 21838e9636ce96c45b342fff51d1e227, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _CloudNoise:
+        m_Texture: {fileID: 2800000, guid: 3cd53088ebd022240b48a990c0d976b1, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _BillowStrength: 0.3
+    - _CloudCoverage: 0.52
+    - _CloudInkOpacity: 0.7
+    - _CloudInkWidth: 1.6
+    - _CloudScale: 1.3
+    - _CloudSoftness: 0.16
+    - _ComicSunRadius: 0.032
+    - _DetailScale: 1.6
+    - _DetailStrength: 0.12
+    - _SkyBandStrength: 0.7
+    - _SkyBands: 5
+    - _SunGlow: 1.2
+    - _SunSize: 0.0025
+    - _WarpScale: 0.28
+    - _WarpSpeed: 0.005
+    - _WarpStrength: 0.45
+    m_Colors:
+    - _CloudColor: {r: 1, g: 0.97999996, b: 0.95, a: 1}
+    - _CloudShadeColor: {r: 0.74, g: 0.78999996, b: 0.88, a: 1}
+    - _CloudSpeed: {r: 0.006, g: 0.002, b: 0, a: 0}
+    - _GroundColor: {r: 0.65999997, g: 0.7, b: 0.74, a: 1}
+    - _HorizonColor: {r: 0.78, g: 0.87, b: 0.96, a: 1}
+    - _ZenithColor: {r: 0.29999998, g: 0.53, b: 0.86, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

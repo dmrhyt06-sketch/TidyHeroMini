@@ -1,0 +1,15 @@
+{
+  "family": "snack_pack",
+  "category": "Atıştırmalık",
+  "rooms": ["lounge", "briefing"],
+  "heroGear": false,
+  "variants": [
+    { "v": 0, "name": "Mısır Gevreği Kutusu", "parts": ["body", "trim", "white", "gemYellow"] },
+    { "v": 1, "name": "Cips Paketi", "parts": ["body", "trim", "white"] },
+    { "v": 2, "name": "Kurabiye Kavanozu", "parts": ["body", "glass", "lightWood"] },
+    { "v": 3, "name": "Meyve Kasesi", "parts": ["body", "gemRed", "gemYellow", "plant"] },
+    { "v": 4, "name": "Enerji Bar Kutusu", "parts": ["body", "trim", "white"] },
+    { "v": 5, "name": "Altılı Kutu İçecek", "parts": ["body", "metal", "trim"] },
+    { "v": 6, "name": "Patlamış Mısır Kovası", "parts": ["body", "white", "cream"] }
+  ]
+}

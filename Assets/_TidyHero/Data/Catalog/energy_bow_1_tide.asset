@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d423e41d99c20c04ab324872ba5ed66e, type: 3}
+  m_Name: energy_bow_1_tide
+  m_EditorClassIdentifier: TidyHero.Runtime::TidyHero.Tidy.TidyItemDefinition
+  itemId: energy_bow_1_tide
+  displayName: Longbow
+  owner: 2
+  description: 
+  category: Bow
+  family: energy_bow
+  rooms:
+  - armory
+  heroGear: 1
+  meshes:
+  - {fileID: -8670151273213183110, guid: f3f9bd065d3f4c34b819eb1907f859a2, type: 3}
+  - {fileID: -8670151273213183110, guid: 9063172befd9dce4c964dcce29ce69f1, type: 3}
+  - {fileID: -8670151273213183110, guid: 224674e5917708d4d90e45b7ed5afa8f, type: 3}
+  - {fileID: -8670151273213183110, guid: 390363ce25db34040b3d97834862f1dd, type: 3}
+  materials:
+  - {fileID: 2100000, guid: eabb7a763d1a3594dbb5237a5af1e1d8, type: 2}
+  - {fileID: 2100000, guid: 8210d876807679f4aa5466c079c40216, type: 2}
+  - {fileID: 2100000, guid: cec39e7a41f98a04f8ad5bca87204ffb, type: 2}
+  - {fileID: 2100000, guid: ba7e422703106ca46bd26a494aa58ec2, type: 2}
+  bounds:
+    m_Center: {x: 0, y: 0.014999999, z: 0.004965946}
+    m_Extent: {x: 0.5746556, y: 0.02145, z: 0.10178405}

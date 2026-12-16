@@ -1,0 +1,16 @@
+{
+  "family": "throwing_blade",
+  "category": "Throwing Blade",
+  "rooms": ["armory", "training"],
+  "heroGear": true,
+  "variants": [
+    { "v": 0, "name": "Hawk Wing Blade", "parts": ["body", "steel", "gold"] },
+    { "v": 1, "name": "Leaf Throwing Blade", "parts": ["body", "steel", "gold"] },
+    { "v": 2, "name": "Lightning Throwing Blade", "parts": ["body", "gold", "glowYellow"] },
+    { "v": 3, "name": "Chevron Boomerang", "parts": ["body", "steel", "trim"] },
+    { "v": 4, "name": "Toothed Throwing Disc", "parts": ["body", "steel", "gold"] },
+    { "v": 5, "name": "Vortex Throwing Blade", "parts": ["body", "steel", "glowCyan"] },
+    { "v": 6, "name": "Wavy Ring Blade", "parts": ["body", "gold", "trim"] },
+    { "v": 7, "name": "Boomerang Blade", "parts": ["body", "steel", "gold"] }
+  ]
+}

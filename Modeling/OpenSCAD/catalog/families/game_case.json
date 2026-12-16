@@ -1,0 +1,15 @@
+{
+  "family": "game_case",
+  "category": "Oyun",
+  "rooms": ["lounge"],
+  "heroGear": false,
+  "variants": [
+    { "v": 0, "name": "Oyun Kutusu", "parts": ["body", "paper", "trim"] },
+    { "v": 1, "name": "Oyun Kutusu Yığını", "parts": ["body", "paper", "trim"] },
+    { "v": 2, "name": "Plak Kılıfı", "parts": ["body", "dark", "trim", "white"] },
+    { "v": 3, "name": "Kutu Oyunu", "parts": ["body", "trim", "paper", "white"] },
+    { "v": 4, "name": "Kart Destesi Kutusu", "parts": ["body", "paper", "trim"] },
+    { "v": 5, "name": "Yapboz Kutusu", "parts": ["body", "trim", "paper", "white"] },
+    { "v": 6, "name": "Zar Kabı", "parts": ["body", "trim", "white", "dark"] }
+  ]
+}

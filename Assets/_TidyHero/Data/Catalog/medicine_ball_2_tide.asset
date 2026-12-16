@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d423e41d99c20c04ab324872ba5ed66e, type: 3}
+  m_Name: medicine_ball_2_tide
+  m_EditorClassIdentifier: TidyHero.Runtime::TidyHero.Tidy.TidyItemDefinition
+  itemId: medicine_ball_2_tide
+  displayName: 7 kg Medicine Ball
+  owner: 2
+  description: 
+  category: Medicine Ball
+  family: medicine_ball
+  rooms:
+  - training
+  heroGear: 1
+  meshes:
+  - {fileID: -8670151273213183110, guid: b78c7f30a296aa2419baec80c9f01c89, type: 3}
+  - {fileID: -8670151273213183110, guid: e7ec214e48a0af042836ebfe269aa5ee, type: 3}
+  materials:
+  - {fileID: 2100000, guid: eabb7a763d1a3594dbb5237a5af1e1d8, type: 2}
+  - {fileID: 2100000, guid: 4f423f9cdf5be124ebef1e451c24c0d6, type: 2}
+  bounds:
+    m_Center: {x: 0, y: 0.14005, z: -0.001699999}
+    m_Extent: {x: 0.14539964, y: 0.14005, z: 0.1496}

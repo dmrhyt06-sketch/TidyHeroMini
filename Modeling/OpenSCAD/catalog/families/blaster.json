@@ -1,0 +1,13 @@
+﻿{
+  "family": "blaster",
+  "category": "Blaster",
+  "rooms": ["armory"],
+  "heroGear": true,
+  "variants": [
+    { "v": 0, "name": "Longshot Duelist", "parts": ["body", "steel", "bodyGlow", "suitDark", "trim"] },
+    { "v": 1, "name": "Sunforge Carbine", "parts": ["body", "steel", "bodyGlow", "suitDark", "trim"] },
+    { "v": 3, "name": "Arc Drum Revolver", "parts": ["body", "steel", "bodyGlow", "suitDark", "trim"] },
+    { "v": 4, "name": "Hexsight Smart Pistol", "parts": ["body", "steel", "bodyGlow", "suitDark", "trim"] },
+    { "v": 5, "name": "Pocket Zapper", "parts": ["body", "steel", "bodyGlow", "trim", "bodyCore", "suitDark"] }
+  ]
+}

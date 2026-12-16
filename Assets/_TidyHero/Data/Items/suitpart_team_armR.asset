@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d423e41d99c20c04ab324872ba5ed66e, type: 3}
+  m_Name: suitpart_team_armR
+  m_EditorClassIdentifier: TidyHero.Runtime::TidyHero.Tidy.TidyItemDefinition
+  itemId: suitpart_team_armR
+  displayName: Team Right Arm Armor
+  owner: 0
+  description: 
+  category: 
+  family: 
+  rooms: []
+  heroGear: 1
+  meshes:
+  - {fileID: 4300000, guid: d158a46a97e71ba45805711bcae0570d, type: 2}
+  - {fileID: 4300000, guid: e9178e4c80d40dd439e4c85b6f7f7eaf, type: 2}
+  - {fileID: 4300000, guid: 0350658df493e594cb6c54db06ce8776, type: 2}
+  - {fileID: 4300000, guid: 37ed0c3ce30f8774a88776c96be994d8, type: 2}
+  materials:
+  - {fileID: 2100000, guid: 123c613459640dc4b98008682869a765, type: 2}
+  - {fileID: 2100000, guid: 1a189999c9e5723458285c520d1b1719, type: 2}
+  - {fileID: 2100000, guid: c901fbe9bfd810d43aa4c6a93efc54cc, type: 2}
+  - {fileID: 2100000, guid: 43cfa7777feda8247a83ec27a5f19a7d, type: 2}
+  bounds:
+    m_Center: {x: 0, y: 0.38824993, z: 0}
+    m_Extent: {x: 0.13694951, y: 0.38824993, z: 0.14524612}

@@ -1,0 +1,16 @@
+{
+  "family": "claw_glove",
+  "category": "Pençe Eldiveni",
+  "rooms": ["armory", "costume"],
+  "heroGear": true,
+  "variants": [
+    { "v": 0, "name": "Üç Bıçaklı Pençe Eldiveni", "parts": ["body", "steel", "leather", "gold"] },
+    { "v": 1, "name": "İki Bıçaklı Pençe Bilekliği", "parts": ["body", "steel", "gold"] },
+    { "v": 2, "name": "Uçları Pençeli Eldiven", "parts": ["body", "steel", "leather", "gold"] },
+    { "v": 3, "name": "Kavisli Pençe Eldiveni", "parts": ["body", "gold", "dark", "steel"] },
+    { "v": 4, "name": "Yelpaze Pençe Bilekliği", "parts": ["body", "steel", "gold"] },
+    { "v": 5, "name": "Kısa Pençeli Yumruk", "parts": ["body", "steel", "leather", "gold"] },
+    { "v": 6, "name": "Yaprak Bıçaklı Bileklik", "parts": ["body", "gold", "steel"] },
+    { "v": 7, "name": "Dalgalı Pençe Eldiveni", "parts": ["body", "steel", "dark", "gold"] }
+  ]
+}

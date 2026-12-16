@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d423e41d99c20c04ab324872ba5ed66e, type: 3}
+  m_Name: polearm_6_tide
+  m_EditorClassIdentifier: TidyHero.Runtime::TidyHero.Tidy.TidyItemDefinition
+  itemId: polearm_6_tide
+  displayName: Hex Halberd
+  owner: 2
+  description: 
+  category: Spear
+  family: polearm
+  rooms:
+  - armory
+  heroGear: 1
+  meshes:
+  - {fileID: -8670151273213183110, guid: 8cef0cb100f7fc04b9a4c5515e3e9f01, type: 3}
+  - {fileID: -8670151273213183110, guid: c58c51458b5f832499fa4b528471317d, type: 3}
+  - {fileID: -8670151273213183110, guid: af749db0bed722a4e9996e9b3ffe9b2e, type: 3}
+  - {fileID: -8670151273213183110, guid: b2c2528ff37eb4b4eb0eec62af02e484, type: 3}
+  - {fileID: -8670151273213183110, guid: 1ede08b132c37df44917ac29074025d3, type: 3}
+  - {fileID: -8670151273213183110, guid: 6c2e68a16f43f7d40a4c654dfc947f93, type: 3}
+  - {fileID: -8670151273213183110, guid: 399dd9203fc072945860934d02035392, type: 3}
+  materials:
+  - {fileID: 2100000, guid: eabb7a763d1a3594dbb5237a5af1e1d8, type: 2}
+  - {fileID: 2100000, guid: eabb7a763d1a3594dbb5237a5af1e1d8, type: 2}
+  - {fileID: 2100000, guid: ba7e422703106ca46bd26a494aa58ec2, type: 2}
+  - {fileID: 2100000, guid: ba7e422703106ca46bd26a494aa58ec2, type: 2}
+  - {fileID: 2100000, guid: 1a189999c9e5723458285c520d1b1719, type: 2}
+  - {fileID: 2100000, guid: cec39e7a41f98a04f8ad5bca87204ffb, type: 2}
+  - {fileID: 2100000, guid: 99a0c8ecd01d89d4e857b5f702cbe265, type: 2}
+  bounds:
+    m_Center: {x: 0.000024974346, y: 0.0182, z: -0.026502892}
+    m_Extent: {x: 0.82572496, y: 0.01840804, z: 0.081247106}

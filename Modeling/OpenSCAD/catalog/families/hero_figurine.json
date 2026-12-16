@@ -1,0 +1,16 @@
+{
+  "family": "hero_figurine",
+  "category": "Figür",
+  "rooms": ["lounge", "reception", "briefing"],
+  "heroGear": true,
+  "variants": [
+    { "v": 0, "name": "Ayakta Duran Figür", "parts": ["body", "cream", "trim", "dark"] },
+    { "v": 1, "name": "Uçan Figür", "parts": ["body", "cream", "trim", "dark"] },
+    { "v": 2, "name": "Yumruğu Havada Figür", "parts": ["body", "cream", "trim", "dark"] },
+    { "v": 3, "name": "Pelerini Açık Figür", "parts": ["body", "cream", "trim", "dark"] },
+    { "v": 4, "name": "Diz Çökmüş Figür", "parts": ["body", "cream", "trim", "dark"] },
+    { "v": 5, "name": "Koşan Figür", "parts": ["body", "cream", "trim", "dark"] },
+    { "v": 6, "name": "Elleri Belinde Figür", "parts": ["body", "cream", "trim", "dark"] },
+    { "v": 7, "name": "Kolları Kavuşturmuş Figür", "parts": ["body", "cream", "trim", "dark"] }
+  ]
+}

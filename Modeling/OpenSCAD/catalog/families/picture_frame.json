@@ -1,0 +1,15 @@
+{
+  "family": "picture_frame",
+  "category": "Fotoğraf Çerçevesi",
+  "rooms": ["lounge", "reception", "briefing"],
+  "heroGear": false,
+  "variants": [
+    { "v": 0, "name": "Dikey Çerçeve", "parts": ["body", "trim", "paper", "plant"] },
+    { "v": 1, "name": "Yatay Çerçeve", "parts": ["body", "trim", "paper", "plant"] },
+    { "v": 2, "name": "Oval Çerçeve", "parts": ["body", "trim", "paper", "plant"] },
+    { "v": 3, "name": "İkili Çerçeve", "parts": ["body", "trim", "paper", "plant"] },
+    { "v": 4, "name": "Polaroid Standı", "parts": ["body", "white", "paper", "plant"] },
+    { "v": 5, "name": "Mini Şövale Çerçeve", "parts": ["body", "wood", "paper", "plant"] },
+    { "v": 6, "name": "Ayaklı Yuvarlak Çerçeve", "parts": ["body", "trim", "paper", "plant"] }
+  ]
+}

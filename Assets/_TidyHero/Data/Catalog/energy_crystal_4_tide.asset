@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d423e41d99c20c04ab324872ba5ed66e, type: 3}
+  m_Name: energy_crystal_4_tide
+  m_EditorClassIdentifier: TidyHero.Runtime::TidyHero.Tidy.TidyItemDefinition
+  itemId: energy_crystal_4_tide
+  displayName: Cut Gem Energy Crystal
+  owner: 2
+  description: 
+  category: Energy Crystal
+  family: energy_crystal
+  rooms:
+  - lab
+  heroGear: 1
+  meshes:
+  - {fileID: -8670151273213183110, guid: c893743602b2e364998107dac1fa37a6, type: 3}
+  - {fileID: -8670151273213183110, guid: b8d1a262ce3639643bd871d24375c89d, type: 3}
+  - {fileID: -8670151273213183110, guid: 1c9e75ea6b55c2644ad1172866144047, type: 3}
+  - {fileID: -8670151273213183110, guid: 3ae0914fc6f6183428ff073bb3ed3658, type: 3}
+  materials:
+  - {fileID: 2100000, guid: 99a0c8ecd01d89d4e857b5f702cbe265, type: 2}
+  - {fileID: 2100000, guid: 4f423f9cdf5be124ebef1e451c24c0d6, type: 2}
+  - {fileID: 2100000, guid: ba7e422703106ca46bd26a494aa58ec2, type: 2}
+  - {fileID: 2100000, guid: 6f5a9ec1ecf8c3740afc8f4dd3da85fc, type: 2}
+  bounds:
+    m_Center: {x: -0.000000074505806, y: 0.10349744, z: 0}
+    m_Extent: {x: 0.08414766, y: 0.104247436, z: 0.07346461}

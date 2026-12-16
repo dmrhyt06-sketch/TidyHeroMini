@@ -1,0 +1,13 @@
+{
+  "family": "data_disc",
+  "category": "Hazmat Canister",
+  "rooms": ["lab"],
+  "heroGear": true,
+  "variants": [
+    { "v": 0, "name": "Gas Cylinder", "parts": ["body", "hazardYellow", "suitDark", "red"] },
+    { "v": 1, "name": "Lead Box", "parts": ["body", "hazardYellow", "suitDark", "red"] },
+    { "v": 2, "name": "Poison Bottle", "parts": ["body", "hazardYellow", "suitDark", "red"] },
+    { "v": 3, "name": "Hazard Drum", "parts": ["body", "hazardYellow", "suitDark", "red"] },
+    { "v": 4, "name": "Mini Canister", "parts": ["body", "hazardYellow", "suitDark", "red"] }
+  ]
+}

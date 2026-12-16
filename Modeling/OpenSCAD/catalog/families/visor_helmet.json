@@ -1,0 +1,16 @@
+{
+  "family": "visor_helmet",
+  "category": "Kask",
+  "rooms": ["costume", "armory"],
+  "heroGear": true,
+  "variants": [
+    { "v": 0, "name": "Vizörlü Tam Kask", "parts": ["body", "glowCyan", "trim", "dark"] },
+    { "v": 1, "name": "Yüzgeçli Açık Kask", "parts": ["body", "trim", "steel"] },
+    { "v": 2, "name": "Tek Bantlı Vizör", "parts": ["body", "glowCyan", "trim"] },
+    { "v": 3, "name": "Gözlüklü Uçuş Kaskı", "parts": ["body", "leather", "steel", "glass"] },
+    { "v": 4, "name": "Tepeli Kask", "parts": ["body", "trim", "gold"] },
+    { "v": 5, "name": "Vizörlü Kulaklık", "parts": ["body", "dark", "glowCyan", "trim"] },
+    { "v": 6, "name": "Antenli Kask", "parts": ["body", "dark", "steel", "glowYellow"] },
+    { "v": 7, "name": "Fanus Kask", "parts": ["body", "glass", "trim"] }
+  ]
+}

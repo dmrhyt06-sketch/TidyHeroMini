@@ -1,6 +1,6 @@
 # Tidy Hero (Mini)
 
-A cozy first-person game where you tidy up the messy main hall of a superhero team's tower, putting each hero's gear back on its own display stand while the city hums outside the windows.
+A cozy first-person game: you tidy up the messy top floor of a superhero team's skyscraper HQ. You put every piece of hero gear back on the right display rack while the city hums outside the windows.
 
 ## Team
 
@@ -9,150 +9,140 @@ A cozy first-person game where you tidy up the messy main hall of a superhero te
 | Demir Hayıt | 240404016 | [dmrhyt06-sketch](https://github.com/dmrhyt06-sketch) | Sound design & recording |
 | Emir Kilik | 240404205 | [MagarasGamelock](https://github.com/MagarasGamelock) | Unity integration |
 
-Level & gameplay design is shared between both members.
+Both members share the level and gameplay design.
 
-> This course project is a much smaller, self-contained version of *TidyHero*, a bigger game the two of us are making. Everything in this repository (code, scene, sounds) is made for this project. Only the idea, the heroes and the art style come from the bigger game.
+> This project is a small, playable slice of *TidyHero*, the bigger game we are making. It keeps the same 3D models, textures, shaders and code. The scope is cut down to one level: the elevator ride up, the Great Hall with the heap of gear, and the Armory with 10 racks (250 items). The other rooms are closed for maintenance. For the course we added an Audio Mixer (Music / SFX / Ambience), footsteps with our own recordings, and impact sounds.
 
 ---
 
 ## 1. Concept
 
-You are the new caretaker of a superhero team's skyscraper headquarters. After last night's victory party, the Great Hall is a mess, and the four heroes' gear lies in a pile on the rug. You pick items up one by one and carry them to the right hero's display stand. Every hero has a colour and a sound of their own, so the hall slowly fills with fire, water, leaves and electricity as the stands fill up. When all four stands are full, the victory fanfare plays and the hall is clean.
+You are the new caretaker of the hero team's tower. After a wild night, all the heroes' gear lies in one big heap in the Great Hall. You pick the items up, carry them into the Armory and hang each one on its rack. A rack holds one kind of item (polearms / blades or hammers) in one hero's colour. Every placed item earns credits. You spend them in the upgrade shop on hero powers that make tidying faster. When every rack is full, the Armory is done and the shift ends with a fanfare.
 
-**The heroes (our own original characters):**
-- **Ember:** fire, red
-- **Tide:** water, blue
-- **Grove:** nature, green
-- **Spark:** electricity, yellow
+**The heroes (our own original characters):** Ember (fire, red), Tide (water, blue), Grove (nature, green), Spark (electricity, yellow) and the Team (violet).
 
 ## 2. Genre & Mood
 
-**Genre:** Cozy first-person tidying and sorting game. It is a relaxing puzzle with no fail state.
+**Genre:** Cozy first-person tidying and sorting game. It has no fail state and no timer.
 
-**Mood:** Warm, calm and satisfying, like a Saturday-morning cartoon. There are no enemies and no timer. The fun is the small reward of every item clicking into place and the feeling that the room is getting cleaner. The city outside should feel big and alive, while the hall feels safe and homely.
+**Mood:** Warm, calm and satisfying, in a Saturday-morning cartoon comic style. The fun is the small reward of each item clicking into place and seeing the room get cleaner. Outside, the city feels big and busy. Inside, the tower feels safe.
 
 ## 3. Core Loop
 
-Look at the pile → pick up an item (pickup sound by material) → read its colour → walk to the matching hero stand (follow its hum) → place it (latch click + the hero's own sound + a combo note) → the stand's lamps light up one by one → stand full (complete chord + a new music layer) → … → all four stands full → victory fanfare.
+The elevator ride ends and the doors open. Then:
 
-**Combo:** placing items quickly one after another (within 5 s) plays the next note of a rising musical scale.
+1. Look at the heap and pick up an item.
+2. Read its kind and colour, then carry it into the Armory.
+3. Hang it on the matching rack. You hear a place sound and earn credits.
+4. Place items quickly to build a combo with rising notes. A full row or a team-up gives a bonus.
+5. A full rack lights up its status lamp and plays a chime.
+6. Buy powers in the shop (U).
+7. When every rack is full, the Armory complete fanfare plays.
 
 ## 4. Controls
 
-| Key | Action |
-|-----|--------|
-| W A S D | Walk |
-| Mouse | Look around |
-| Left Shift | Run |
-| Left Mouse / E | Pick up / place item |
-| Right Mouse (hold) | Rotate the held item |
-| Mouse Wheel | Hold the item closer / further |
-| G | Drop the held item |
-| Esc | Pause menu (with Music / Sound effects / Ambience volume sliders) |
-| Enter / Space | Start from the title screen |
+| Action | Keyboard / mouse | Gamepad |
+|--------|------------------|---------|
+| Move / look | WASD / mouse | Left / right stick |
+| Run | Left Shift | Left stick press |
+| Crouch | Ctrl or C | Right stick press |
+| Pick up / place | Left mouse or E | Right trigger |
+| Rotate held item | Right mouse | Left trigger |
+| Hold closer / further | Mouse wheel | LT + d-pad |
+| Switch held item | R | RB |
+| Drop item | G | B |
+| Powers: vine lasso / lightning / super vision | F / Q / X | X / LB / Y |
+| Album | Tab | D-pad right |
+| Upgrade shop | U | Select |
+| Floor status / find strays | M / H | D-pad up / down |
+| Pause | Esc | Start |
 
-Headphones are recommended, because you can find the stands by ear.
+All keys can be rebound in the settings. A power works only after you buy it in the shop.
 
 ## 5. Scope
 
-**How big:** One room (the Great Hall) with one pile of **40 items** (4 heroes × 10 items) and **4 display stands**. It takes about **5–10 minutes** to play. One scene, one player, one TV on the wall, a title screen, a pause menu and one ending (all stands full).
-
-**What is NOT in the game:**
-- No combat, enemies, health or fail state
-- No other rooms, floors or elevator. Only the Great Hall.
-- No shop, upgrades, super powers, pets or save files (those are in the bigger game)
-- No cutscenes or spoken dialogue. Only a short text intro.
-- No gamepad support and no multiplayer
-- No well-known superhero characters, names or logos. All heroes are our own.
+- **One level:** the elevator intro, the Great Hall (where the heap lands) and the Armory (10 racks, 50 item variants, 250 items).
+- **Closed rooms:** the Training Hall, the Lab, the Briefing Room, the Lounge and the WC are taped off ("Under maintenance").
+- **Systems kept:** pick up / carry / place, Hero Combo, credits and the upgrade shop with hero powers, album, saves (3 slots), settings, help tips.
+- **Cut for this project:** the companion dog and the city events (birds, sky ship, helicopter, weather, hero flyby, hall TV news). Only the city ambience and distant car horns remain.
+- **Length:** about 15–25 minutes from the elevator to a full Armory.
 
 ## 6. Audio Vision
 
-**What does the world sound like?**
-A quiet, warm room high above a busy city. Through the big windows you hear a soft city bed: far-away traffic, wind at the top of the tower, and now and then a siren or a helicopter passing far outside. Inside there is a gentle room tone. Your footsteps change between the rug and the hard floor. A TV on the wall plays a short news jingle every couple of minutes. Calm music plays softly, and it grows by one instrument every time a stand is finished.
+Every sound should make tidying feel good and should tell the player something without a word of text:
 
-**The 3 most important sounds and why:**
-1. **Item placed on the right stand (click + hero sound + combo note):** This is the main reward of the game, so it must feel satisfying every single time. It has 4 random click variations, and each hero adds a small sound of their own: a fire whoosh, a water drop, a leaf rustle or an electric zap. The player *hears* which stand they filled, and quick placements climb a musical scale.
-2. **Hero stand hum (3D loop per stand):** Each stand plays a quiet loop in its hero's style. It tells the player where each stand is without looking, and it gets louder and fuller as the stand fills up. A full stand plays a short "complete" chord.
-3. **Item pickup and impact (Foley by material):** Every item sounds like what it is made of: metal, cloth, wood or plastic. Dropping an item plays an impact sound whose volume follows the hit speed. This makes the objects feel real and tells the player what they are holding.
-
-**How does sound help the player play?**
-- **Right or wrong:** A bright click with the hero's layer means correct. A soft, low "bonk" means the item does not belong on that stand.
-- **Direction:** The 3D hums of the four stands guide the player through the room by ear.
-- **Progress:** Stand hums get fuller as the stands fill, a "complete" chord plays when a stand is done, and the music adds a new layer for each finished stand (marimba → drums → bells → strings).
-- **Rhythm:** The rising combo notes encourage a steady, relaxed flow.
-- **Pause:** The music goes muffled (low-pass) while the game is paused.
-- **The world outside:** City sounds, sirens, the helicopter and the TV jingle keep the room alive without asking anything of the player.
+- **SFX:** short, soft and bouncy. Pick-up, place and combo sounds are musical, so a fast tidying streak becomes a little melody. Bigger moments (a full rack, a full room, a power) get bigger, brighter chords.
+- **Music:** a warm, slow lo-fi track (felt piano, Rhodes, kalimba, brushes) at 84 BPM. It stays in the background and never hurries the player. The elevator has its own lift muzak.
+- **Ambience:** the city far below: a wind-and-traffic bed and the odd distant car horn, placed in 3D outside the windows. It reminds the player how high up they are.
+- **Footsteps:** our own recordings. They are wood in the hall and stone in the Armory, and come faster and louder when you run.
 
 ### Audio Mixer
 
-`Assets/TidyMini/Audio/TidyMini.mixer` has three groups under Master: **Music**, **SFX** and **Ambience**. Their volumes are exposed as `MusicVol`, `SFXVol` and `AmbienceVol` and are controlled by the sliders in the pause menu.
+`Assets/_TidyHero/Resources/Audio/TidyHeroMixer.mixer`. The editor script `Scripts/Editor/MixerMaker.cs` creates it (menu **TidyHero → Build Audio Mixer**):
 
-| Group | What goes there |
-|-------|-----------------|
-| Music | Music layers, victory fanfare |
-| SFX | Footsteps, pickup, impact, place, hero sounds, bonk, stand hums, complete chord, combo, TV, UI |
-| Ambience | City bed, room tone, window wind, siren, helicopter |
+| Group | Exposed volume | What goes there |
+|-------|----------------|-----------------|
+| Master | — | everything |
+| Music | `MusicVol` | shift music, title music, elevator muzak |
+| SFX | `SFXVol` | items, footsteps, impacts, combo, powers, shop, UI, elevator doors and bell |
+| Ambience | `AmbienceVol` | city bed, distant horns, elevator hum |
+
+Code sends every AudioSource to its group with `GameAudio.Route(source, Bus)` (`Scripts/Runtime/Audio/GameAudio.cs`).
 
 ## 7. Sound List
 
-Update this table as you work.
+Trigger types used: **Interaction** (player action), **Collision**, **Movement**, **Game event / state**, **Timer / 3D world**, **UI**.
 
 | # | Sound | Category | Trigger | Where / When | Source | Why | Status |
 |---|-------|----------|---------|--------------|--------|-----|--------|
-| 1 | City bed behind glass (stereo loop) | Ambience | Game state (always on, 2D) | Whole level, low-pass "behind glass" | AI – code-generated in Unity (C# synthesis written with Claude), prompt: "distant city traffic bed heard through a window, loopable" | A big, living city outside a safe room | Implemented |
-| 2 | High-rise wind | Ambience | Distance (3D) | Loop at each of the 3 windows | AI – code-generated (Claude), prompt: "soft wind at the top of a tower, slow gusts, faint whistle" → **to be replaced by own recording** (blowing over a bottle) | Feeling of height | Implemented |
-| 3 | Hall room tone | Ambience | Game state (always on, 2D) | Whole level, very quiet | AI – code-generated (Claude) | Stops the room from feeling dead and silent | Implemented |
-| 4 | Distant siren | Ambience | Game state (random every 35–80 s) | Far outside a random window (3D) | AI – code-generated (Claude), prompt: "distant two-tone siren with city echo" | Small life events in the city | Implemented |
-| 5 | Distant helicopter | Ambience | Game state (random every 35–80 s) | Far outside a random window (3D) | AI – code-generated (Claude), prompt: "helicopter passing far away" | Small life events in the city | Implemented |
-| 6 | Footsteps on hard floor (6 variations) | Foley | Movement / Speed | Every step on the floor; faster and louder when running | AI – code-generated placeholder → **Own recording planned** (shoes on tiles) | Grounds the player in the room | Implemented |
-| 7 | Footsteps on the rug (6 variations) | Foley | Movement / Speed | Every step on the rug | AI – code-generated placeholder → **Own recording planned** (shoes on carpet) | Floor type is heard | Implemented |
-| 8 | Item pickup: metal / cloth / wood / plastic (3 variations each) | Foley | Key press (E / Left click) | When an item is picked up | AI – code-generated placeholder → **Own recording planned** (handling real objects) | Tells the player what they are holding | Implemented |
-| 9 | Item impact: metal / cloth / wood / plastic (3 variations each) | Foley | Collision | Dropped item hits something; volume and pitch follow the hit speed | AI – code-generated placeholder → **Own recording planned** (dropping the same objects) | Makes objects feel physical | Implemented |
-| 10 | Correct place "click" (4 variations) | SFX | Key press (E / Left click) | Item placed on the right stand (3D at the stand) | AI – code-generated (Claude), prompt: "satisfying latch click, two clicks and a soft settle" | Main reward of the game | Implemented |
-| 11 | Hero layer: Ember fire whoosh | SFX | Key press | With #10 on Ember's stand | AI – code-generated (Claude), prompt: "short soft fire whoosh with crackles, cartoon" | Hear which hero you helped | Implemented |
-| 12 | Hero layer: Tide water drop | SFX | Key press | With #10 on Tide's stand | AI – code-generated (Claude) → **Own recording planned** (water drop in a glass) | Hear which hero you helped | Implemented |
-| 13 | Hero layer: Grove leaf rustle | SFX | Key press | With #10 on Grove's stand | AI – code-generated (Claude) → **Own recording planned** (shaking leaves) | Hear which hero you helped | Implemented |
-| 14 | Hero layer: Spark electric zap | SFX | Key press | With #10 on Spark's stand | AI – code-generated (Claude), prompt: "tiny friendly electric zap, cartoon" | Hear which hero you helped | Implemented |
-| 15 | Wrong stand "bonk" (2 variations) | SFX | Key press | Item does not belong on the stand | AI – code-generated (Claude) → **Own recording planned** (knock on a cardboard box) | Gentle "no", not a punishment | Implemented |
-| 16 | Hero stand hum (×4, one per hero) | SFX | Distance (3D) | Loop on each stand, louder as it fills | AI – code-generated (Claude), prompt: "soft warm hum in the hero's style (fire flicker / water swell / leafy tremolo / electric buzz), loopable" | Find stands by ear, shows progress | Implemented |
-| 17 | Stand complete chord | SFX | Game state | When a stand gets its last item | AI – code-generated (Claude), prompt: "bright bell arpeggio with a soft pad" | Milestone reward | Implemented |
-| 18 | Combo notes (8-note pentatonic scale) | SFX | Speed | Quick placements climb the scale | AI – code-generated (Claude), prompt: "marimba notes, C major pentatonic" | Encourages a steady flow | Implemented |
-| 19 | TV news jingle | SFX | Distance (3D) / Game state | Wall TV, first after 25 s, then every 90–150 s | AI – code-generated (Claude), prompt: "short brass news jingle with timpani" | Small life event in the room | Implemented |
-| 20 | Music: base loop (pad + bass) | Music | Game state | Whole level, 90 bpm, 8 bars | AI – code-generated (Claude), prompt: "cozy cartoon loop, C–Am–F–G, soft pad and bass" | Relaxed mood | Implemented |
-| 21 | Music layers: marimba, drums, bells, strings | Music | Game state | One more layer fades in for every finished stand; low-pass while paused | AI – code-generated (Claude) | Music grows with progress | Implemented |
-| 22 | Victory fanfare | Music | Game state | All 4 stands full | AI – code-generated (Claude), prompt: "short heroic cartoon brass fanfare with timpani roll and cymbal" | Big ending reward | Implemented |
-| 23 | Menu click (2 variations) | UI | UI click | Every menu button | AI – code-generated (Claude) → **Own recording planned** (pen click) | Menu feedback | Implemented |
-| 24 | Pause in / out swoosh | UI | Key press (Esc) | Opening / closing the pause menu | AI – code-generated (Claude) | Clear pause state | Implemented |
+| 1 | Footsteps (wood / stone) | SFX | Movement | Every stride while walking; faster and louder when running; wood in the hall, stone in the Armory | **Own recording** (Foley); a code placeholder plays until the recordings are in | Grounds the player, tells the floors apart | Implemented (placeholder) |
+| 2 | Item pick-up | SFX | Interaction | Click / E on an item | Procedural (code) | Confirms the grab | Implemented |
+| 3 | Item drop | SFX | Interaction | G, or letting go away from a rack | Procedural | Confirms the release | Implemented |
+| 4 | Item impact thud | SFX | Collision | A dropped item hits the floor or a wall; louder and lower on hard hits | Procedural, pitched by hit speed | Gives the gear weight | Implemented |
+| 5 | Place on rack | SFX | Interaction | An item snaps into its slot | Procedural comic "pop" chord | The core reward | Implemented |
+| 6 | Combo notes | SFX | Game event | Each quick placement plays the next note; a falling tone when the combo ends | Procedural | Turns a streak into a melody | Implemented |
+| 7 | Row chime / Team-up | SFX | Game event | A full row of one variant / every hero's version of one variant | Procedural | Bonus feedback | Implemented |
+| 8 | Rack complete | SFX | Game state | The 25th item on a rack | Procedural chord | Milestone | Implemented |
+| 9 | Room complete fanfare | SFX | Game state | The last Armory rack is full | Procedural fanfare | End of the level | Implemented |
+| 10 | Shop purchase | SFX | UI / Interaction | Buying a power in the shop (U) | Procedural | Reward for spending | Implemented |
+| 11 | Hero powers (lightning zap, vine whip and pop, fizzle, "not ready" buzz) | SFX | Interaction | Q / F; the buzz plays while a power is cooling down | Procedural | Each power has its own voice | Implemented |
+| 12 | Super vision hum | SFX | Interaction (hold) | While X is held | Procedural loop | A feeling of "scanning" | Implemented |
+| 13 | UI click / tick | SFX | UI | Buttons, sliders, menu focus | Procedural | Menu feedback | Implemented |
+| 14 | Elevator hum | Ambience | Game state | During the elevator intro | Procedural loop | The ride up | Implemented |
+| 15 | Floor ticks + arrival bell | SFX | Timer / Game event | Each floor passed; the bell on arrival | Procedural | Builds up to the reveal | Implemented |
+| 16 | Elevator doors | SFX | Game event | The doors slide open at the top | Procedural | Start of the shift | Implemented |
+| 17 | Elevator muzak | Music | Game state | During the elevator ride | Procedural (composed in code) | Humour; sets the cozy tone | Implemented |
+| 18 | Shift music (lo-fi loop) | Music | Game state | From the doors opening to the end | Procedural (composed in code, 137 s loop) | Calm, steady mood | Implemented |
+| 19 | Title music | Music | Game state | Title screen | Procedural | First impression | Implemented |
+| 20 | City ambience bed | Ambience | Always on, 3D outside the windows | Whole level | Procedural loop | Height and scale of the city | Implemented |
+| 21 | Distant car horns | Ambience | Timer (random 14–45 s), 3D | Somewhere in the streets below | Procedural | A living city | Implemented |
+| 22 | Footstep takes (wood, stone) | SFX | Movement | Replace the placeholder in #1 | **Own recording** (phone / mic, Foley on wood and stone) | Course requirement; more natural steps | Planned |
 
-**Category:** Ambience / Foley / SFX / UI / Music / Voice
-**Trigger:** UI click · Distance (3D) · Enter area · Key press · Collision · Movement · Speed · Game state
-**Source:** Own recording / Internet (link) / AI (tool + prompt)
-**Status:** Planned / Implemented / Final
+### Adding our own recordings
 
-**Trigger types used in the game:** UI click, Distance (3D), Key press, Collision, Movement, Speed, Game state.
-
-### Replacing a sound with your own recording
-
-1. Record the sound (phone or microphone), trim it and save it as `.wav`.
-2. Name it with the sound's key and a number, for example `step_hard_01.wav`, `step_hard_02.wav`, … Keys are the file names in `Assets/TidyMini/Audio/Generated` without the `_00` number.
-3. Put the files in `Assets/TidyMini/Audio/Own/`.
-4. Run **TidyMini → Build Scene** in Unity. Own recordings replace the generated sounds with the same key (the console says "Own recording replaces ...").
-5. Change the row's **Source** to "Own recording" in the table above.
+1. Record several short takes (~0.3 s each): steps on a wooden floor, and steps on stone or tiles.
+2. Trim them, export them as mono 44.1 kHz `.wav` files and normalise them to about −3 dB.
+3. Put the wood takes in `Assets/_TidyHero/Resources/Audio/Own/Footsteps/Wood/` and the stone takes in `.../Footsteps/Stone/`. Any file names work.
+4. Press Play. The console prints `Footsteps (Wood): N own recordings`. The code placeholder plays only while a folder is empty.
 
 ## How to open and play
 
-1. Open the project with **Unity 6000.6.7f1**.
-2. Run **TidyMini → Build Scene** once. It creates the sounds, the Audio Mixer and `Assets/TidyMini/Scenes/GreatHall.unity`.
-3. Open `GreatHall.unity` and press Play.
-
-To build a Windows version, use **File → Build Profiles** (the scene is already in the build list).
+1. Use Unity **6000.6.7f1** (URP). Open the project folder in Unity Hub. The first import takes a while.
+2. Open `Assets/_TidyHero/Scenes/Main.unity` and press Play. The title screen opens; choose **Play**.
+3. To rebuild the scene after a code change, use the menu **TidyHero → Build Blockout Scene**. Code generates the scene, so don't edit it by hand.
+4. For a Windows build, use the menu **TidyHero → Course → Build Windows Player** (it writes to `Builds/Windows/`).
 
 ## 8. Credits & Licences
 
-List every sound or asset you didn't make yourselves, with its link and licence.
-
 | Asset | Author | Link | Licence |
 |-------|--------|------|---------|
-| All current sounds (code-generated synthesis in `Assets/TidyMini/Editor/SoundSynth.cs`) | Written by the team with Claude (Anthropic AI) | https://claude.ai | Our own code. The generated audio is used in this project only. |
-| Game code and the scene builder | Written by the team with Claude (Anthropic AI) | https://claude.ai | Our own code |
-| LegacyRuntime font (3D text labels) | Unity Technologies | https://unity.com | Built into Unity |
+| Game code, scene builder, all current sounds and music (synthesised in code: `Scripts/Runtime/Audio/`) | The team, written with Claude (Anthropic AI) | https://claude.ai | Our own code |
+| Furniture, racks, items, architecture (OpenSCAD sources in `Modeling/OpenSCAD`) | The team, with Claude | — | Our own models |
+| Hero figure models | The team (Tripo AI generations and our own Blender scripts) | https://www.tripo3d.ai | Our own generated content |
+| Footstep recordings | The team (Demir Hayıt) | — | Our own recordings |
+| Bangers font | Vernon Adams | https://fonts.google.com/specimen/Bangers | SIL Open Font License 1.1 |
+| Inter font | Rasmus Andersson | https://fonts.google.com/specimen/Inter | SIL Open Font License 1.1 |
+| Chakra Petch font | Cadson Demak | https://fonts.google.com/specimen/Chakra+Petch | SIL Open Font License 1.1 |
+| Liberation Sans (TextMesh Pro default) | Red Hat | https://unity.com | SIL Open Font License 1.1 |
+
+All heroes, emblems and names are our own. The game uses no characters or logos from existing superhero brands.

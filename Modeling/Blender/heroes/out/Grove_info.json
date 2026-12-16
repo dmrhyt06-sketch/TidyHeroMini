@@ -1,0 +1,23 @@
+{
+ "name": "Grove",
+ "tris": 36766,
+ "verts": 18622,
+ "swatches": [
+  "suit",
+  "skin",
+  "vine",
+  "dark",
+  "bark",
+  "bark2",
+  "moss",
+  "leaf",
+  "embl",
+  "eyewhite",
+  "pupil",
+  "beard",
+  "mouth",
+  "tongue",
+  "leaf2"
+ ],
+ "bones": 39
+}
