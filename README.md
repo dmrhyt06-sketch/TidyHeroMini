@@ -95,7 +95,7 @@ Trigger types used: **Interaction** (player action), **Collision**, **Movement**
 
 | # | Sound | Category | Trigger | Where / When | Source | Why | Status |
 |---|-------|----------|---------|--------------|--------|-----|--------|
-| 1 | Footsteps (wood / stone) | SFX | Movement | Every stride while walking; faster and louder when running; wood in the hall, stone in the Armory | **Own recording** (Foley) on wood; stone still uses a code placeholder until its recording is in | Grounds the player, tells the floors apart | Implemented (wood: own recording; stone: placeholder) |
+| 1 | Footsteps (wood / stone) | SFX | Movement | Every stride while walking; faster and louder when running; wood in the hall, stone in the Armory | **Own recording** (Foley): our own footsteps, EQ'd separately for wood and stone | Grounds the player, tells the floors apart | Implemented |
 | 2 | Item pick-up | SFX | Interaction | Click / E on an item | Procedural (code) | Confirms the grab | Implemented |
 | 3 | Item drop | SFX | Interaction | G, or letting go away from a rack | Procedural | Confirms the release | Implemented |
 | 4 | Item impact thud | SFX | Collision | A dropped item hits the floor or a wall; louder and lower on hard hits | Procedural, pitched by hit speed | Gives the gear weight | Implemented |
@@ -116,7 +116,7 @@ Trigger types used: **Interaction** (player action), **Collision**, **Movement**
 | 19 | Title music | Music | Game state | Title screen | Procedural | First impression | Implemented |
 | 20 | City ambience bed | Ambience | Always on, 3D outside the windows | Whole level | Procedural loop | Height and scale of the city | Implemented |
 | 21 | Distant car horns | Ambience | Timer (random 14–45 s), 3D | Somewhere in the streets below | Procedural | A living city | Implemented |
-| 22 | Footstep takes (wood, stone) | SFX | Movement | Replace the placeholder in #1 | **Own recording** (phone / mic, Foley on wood and stone) | Course requirement; more natural steps | Implemented (wood); stone planned |
+| 22 | Footstep takes (wood, stone) | SFX | Movement | The takes that #1 plays (5 wood, 4 stone) | **Own recording** (phone / mic, Foley on wood and stone) | Course requirement; more natural steps | Implemented |
 
 ### Adding our own recordings
 
