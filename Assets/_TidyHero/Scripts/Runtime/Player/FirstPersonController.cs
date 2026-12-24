@@ -265,7 +265,7 @@ namespace TidyHero.Player
 
             Vector2 input = MoveInput;
             input = Vector2.ClampMagnitude(input, 1f);
-            float speed = (IsCrouching ? crouchSpeed : Controls.SprintActive ? sprintSpeed : walkSpeed) * SpeedMultiplier;
+            float speed = (IsCrouching ? crouchSpeed : (Controls.SprintActive || (Pilot && PilotSprint)) ? sprintSpeed : walkSpeed) * SpeedMultiplier;
 
             Vector3 wish = (transform.right * input.x + transform.forward * input.y) * speed;
             Vector3 horizontal = Vector3.Lerp(new Vector3(velocity.x, 0f, velocity.z), wish, 1f - Mathf.Exp(-acceleration * Time.deltaTime));
@@ -283,6 +283,7 @@ namespace TidyHero.Player
             get
             {
                 if (!MovementEnabled || !HasControl) return Vector2.zero;
+                if (Pilot) return PilotMove;
                 Vector2 input = Controls.Move.ReadValue<Vector2>();
                 if (input == Vector2.zero) input = DirectMove(); // fallback, see DirectMove
                 return input;
@@ -317,6 +318,23 @@ namespace TidyHero.Player
         /// <summary>Test hooks: largest shake offset asked for / applied (m) since the test last reset them to 0.</summary>
         public float ShakeRawPeak { get; set; }
         public float ShakePeak { get; set; }
+
+        /// <summary>Course video autopilot (editor tool CourseVideo): while true, movement comes from <see cref="PilotMove"/>
+        /// (x strafe, y forward; footsteps, bob and collisions as usual) and the view from <see cref="SetLook"/>.</summary>
+        public static bool Pilot;
+        public static Vector2 PilotMove;
+        public static bool PilotSprint;
+
+        [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+        static void ResetPilot() { Pilot = false; PilotMove = Vector2.zero; PilotSprint = false; }
+
+        /// <summary>Sets the view without moving the player (autopilot).</summary>
+        public void SetLook(float newYaw, float newPitch)
+        {
+            yaw = newYaw;
+            pitch = Mathf.Clamp(newPitch, -maxPitch, maxPitch);
+            ApplyRotation();
+        }
 
         public float Yaw => yaw;
         public float Pitch => pitch;
