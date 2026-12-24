@@ -1,6 +1,7 @@
 using System;
 using System.Collections;
 using System.Collections.Generic;
+using TidyHero.Audio;
 using TidyHero.Tidy;
 using UnityEngine;
 using Random = UnityEngine.Random;
@@ -397,6 +398,7 @@ namespace TidyHero.World
                 {
                     whooshed = true;
                     PlayAttached(ctx, fig.gameObject, whooshClip, 1f, 25f, 900f, 1.2f);
+                    OwnFar(OwnFoley.ItemSwish, fig.transform.position, 1f, 0.75f); // our sword-swing take as the rush past
                 }
                 yield return null;
             }
@@ -510,6 +512,7 @@ namespace TidyHero.World
                 {
                     whooshed = true;
                     PlayAttached(ctx, heroes[0].fig.gameObject, whooshClip, 1f, 25f, 900f, 1.2f);
+                    OwnFar(OwnFoley.ItemSwish, heroes[0].fig.transform.position, 1f, 0.75f);
                 }
                 yield return null;
             }
@@ -939,6 +942,9 @@ namespace TidyHero.World
             return best;
         }
 
+        /// <summary>Test hook (course build): knocks on the glass heard so far (own hit takes).</summary>
+        public static int KnocksOnGlass;
+
         IEnumerator HeroWaveEvent(EventContext ctx)
         {
             if (!HeroFigure.Available) yield break;
@@ -991,6 +997,37 @@ namespace TidyHero.World
                 }
                 waver.Thrust = 0.55f; // a gentle hover jet while he waves
 
+                // Course build: knock knock on the glass first (our own hit takes at the pane, punch pose), then the wave.
+                Vector3 pane = new Vector3(glass.x, eye.y - 0.2f, glass.z);
+                Vector3 close = hover - outward * 1.6f; // 1 m off the glass: a fist reaches the pane
+                for (float t = 0f; t < 0.7f; t += Time.deltaTime)
+                {
+                    waver.transform.SetPositionAndRotation(Vector3.Lerp(hover, close, Mathf.SmoothStep(0f, 1f, t / 0.7f)), facing);
+                    yield return null;
+                }
+                for (int knock = 0; knock < 3; knock++)
+                {
+                    waver.Pose = HeroPose.Punch;
+                    for (float t = 0f; t < 0.14f; t += Time.deltaTime)
+                    {
+                        waver.transform.SetPositionAndRotation(close - outward * (0.22f * t / 0.14f), facing);
+                        yield return null;
+                    }
+                    KnocksOnGlass++;
+                    OwnFoley.PlayAt(OwnFoley.Pick(OwnFoley.ItemHit), pane, knock == 2 ? 0.9f : 0.7f, 0.04f, 2.5f, 1.15f, 40f);
+                    for (float t = 0f; t < 0.28f; t += Time.deltaTime)
+                    {
+                        waver.transform.SetPositionAndRotation(close - outward * (0.22f * (1f - t / 0.28f)), facing);
+                        yield return null;
+                    }
+                }
+                waver.Pose = HeroPose.Hover;
+                for (float t = 0f; t < 0.6f; t += Time.deltaTime)
+                {
+                    waver.transform.SetPositionAndRotation(Vector3.Lerp(close, hover, Mathf.SmoothStep(0f, 1f, t / 0.6f)), facing);
+                    yield return null;
+                }
+
                 // Hover and wave (arm + a little body bob; a cape ripples on its own), in the hero's own manner (HeroFigure.Style).
                 waver.Pose = HeroPose.Wave;
                 waver.WaveRate = waver.StyleWaveRate * Random.Range(0.9f, 1.1f);  // each hero waves in its own tempo
@@ -1006,6 +1043,7 @@ namespace TidyHero.World
                 waver.Pose = FlyPose(waver);
                 waver.Thrust = 1f;
                 PlayAttached(ctx, waver.gameObject, windClip, 1f, 4f, 400f, 0.6f, 1f);
+                OwnFoley.PlayAt(OwnFoley.Pick(OwnFoley.ItemSwish), hover, 1f, 0.05f, 4f, 0.8f, 120f); // off with a swing whoosh
                 var leave = WaverPath(hover, outward, across, false);
                 st.started = false;
                 for (float t = 0f; t < 3.5f; t += Time.deltaTime)

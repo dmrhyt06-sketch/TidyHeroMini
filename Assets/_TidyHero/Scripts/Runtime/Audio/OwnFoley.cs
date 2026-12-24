@@ -57,15 +57,17 @@ namespace TidyHero.Audio
         static AudioSource[] pool;
         static int next;
 
-        /// <summary>One 3D mono one-shot at a world position (SFX group), random pitch / volume spread.</summary>
-        public static void PlayAt(AudioClip clip, Vector3 position, float volume, float pitchSpread = 0.06f, float minDistance = 1.5f)
+        /// <summary>One 3D mono one-shot at a world position (SFX group), random pitch / volume spread. Far events outside the
+        /// window (sky duel, flyby) pass a big <paramref name="minDistance"/> / <paramref name="maxDistance"/> so they carry.</summary>
+        public static void PlayAt(AudioClip clip, Vector3 position, float volume, float pitchSpread = 0.06f, float minDistance = 1.5f,
+            float pitch = 1f, float maxDistance = 30f)
         {
             if (!clip) return;
             if (pool == null || pool.Length == 0 || !pool[0])
             {
                 var root = new GameObject("Own Foley Voices");
                 Object.DontDestroyOnLoad(root);
-                pool = new AudioSource[8];
+                pool = new AudioSource[12];
                 for (int i = 0; i < pool.Length; i++)
                 {
                     var go = new GameObject("Voice " + i);
@@ -84,7 +86,8 @@ namespace TidyHero.Audio
             next = (next + 1) % pool.Length;
             src.transform.position = position;
             src.minDistance = minDistance;
-            src.pitch = Random.Range(1f - pitchSpread, 1f + pitchSpread);
+            src.maxDistance = Mathf.Max(maxDistance, minDistance * 2f);
+            src.pitch = pitch * Random.Range(1f - pitchSpread, 1f + pitchSpread);
             src.volume = Mathf.Clamp01(volume * Random.Range(0.88f, 1f)) * GameAudio.Effects;
             src.clip = clip;
             src.Play();

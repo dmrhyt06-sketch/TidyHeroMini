@@ -310,6 +310,11 @@ namespace TidyHero.World
             if (voice >= 0 && battleVoices[voice] != null && battleVoices[voice].loop) battleVoices[voice].stopping = true;
         }
 
+        /// <summary>Course build: one of the team's own Foley takes far out over the city (heard from ~45 m at full level, log
+        /// rolloff to 700 m), pitched down a little: fighters are bigger than an item in the hands.</summary>
+        static void OwnFar(string folder, Vector3 at, float volume, float pitch) =>
+            OwnFoley.PlayAt(OwnFoley.Pick(folder), at, volume * 0.55f, 0.06f, 45f, pitch, 700f);
+
         // =====================================================================
         // Hooks called from WorldEventDirector.Battle.cs (one line each there)
         // =====================================================================
@@ -337,13 +342,21 @@ namespace TidyHero.World
             // the finale's blast carries its own crack + punch: a hit on top of it summed past full scale (measured)
             if (finale) PlayBattle(ctx, 8, CityAudio.BattleFinale, at, 0.78f, 0.02f, big: true);
             else PlayBattle(ctx, 2, Alternate(CityAudio.BattleHitBase + c * 2, ref lastHitClip), at, 0.62f, 0.06f);
+            if (finale) { OwnFar(OwnFoley.ItemCrack, at, 1f, 0.9f); OwnFar(OwnFoley.ItemHit, at, 1f, 0.75f); }
+            else OwnFar(OwnFoley.ItemHit, at, 0.8f, 0.9f);
         }
 
-        void BattleSndBlock(EventContext ctx, Vector3 at) =>
+        void BattleSndBlock(EventContext ctx, Vector3 at)
+        {
             PlayBattle(ctx, 3, Alternate(CityAudio.BattleBlockBase, ref lastBlockClip), at, 0.6f, 0.05f);
+            OwnFar(OwnFoley.RackClang, at, 0.85f, 0.9f); // a parry rings like crossed blades
+        }
 
-        void BattleSndWhiff(EventContext ctx, Vector3 at) =>
+        void BattleSndWhiff(EventContext ctx, Vector3 at)
+        {
             PlayBattle(ctx, 4, CityAudio.BattleWhiffBase + Random.Range(0, 2), at, 0.45f, 0.07f);
+            OwnFar(OwnFoley.ItemSwish, at, 0.9f, 0.85f);
+        }
 
         /// <summary>WHAM! / KA-RUNCH!: the whoosh in starts <see cref="CityAudio.BattleMeleePreroll"/> s before the contact.</summary>
         void BattleSndMelee(EventContext ctx, Vector3 at)
@@ -352,6 +365,8 @@ namespace TidyHero.World
             if (pick == lastMeleeClip) pick = CityAudio.BattleMeleeBase + (pick - CityAudio.BattleMeleeBase + 1) % 3;
             lastMeleeClip = pick;
             PlayBattle(ctx, 5, pick, at, 0.75f, 0.05f, preroll: CityAudio.BattleMeleePreroll, big: true);
+            OwnFar(OwnFoley.RackClang, at, 1f, 0.85f);  // the sword clash recording on the WHAM!
+            OwnFar(OwnFoley.ItemHit, at, 0.8f, 0.8f);
         }
 
         /// <summary>Both fire into each other: both shots, then the grinding tension until the release (<paramref name="seconds"/>).</summary>
@@ -367,12 +382,14 @@ namespace TidyHero.World
         {
             PlayBattle(ctx, 7, CityAudio.BattleOverload, meet, 0.72f, 0.03f, big: true);
             PlayBattle(ctx, 2, Alternate(CityAudio.BattleHitBase + BattleTimbre(winner) * 2, ref lastHitClip), hit, 0.3f, 0.06f);
+            OwnFar(OwnFoley.ItemCrack, hit, 0.8f, 0.9f);
         }
 
         /// <summary>Knocked toward the sun: a launch whoosh that rides with the loser (own doppler as it flies off).</summary>
         void BattleSndLaunch(EventContext ctx, HeroFigure loser)
         {
             if (loser) PlayBattle(ctx, 9, CityAudio.BattleLaunch, loser.transform.position, 0.55f, 0.03f, follow: loser.transform, big: true);
+            if (loser) OwnFar(OwnFoley.ItemSwish, loser.transform.position, 1f, 0.7f);
         }
 
         /// <summary>The twinkle's "ting!" (placed 30 m out toward it, like before: the real point is 0.6-1.8 km away).</summary>

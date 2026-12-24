@@ -89,9 +89,9 @@ namespace TidyHero.World
             { EventKind.Explosion, (180f, 90f, 1.3f) },
             { EventKind.Helicopter, (120f, 0f, 1.8f) },
             { EventKind.SkyBase, (300f, 120f, 0.8f) },
-            { EventKind.Battle, (200f, 120f, 1.2f) },
+            { EventKind.Battle, (150f, 90f, 1.2f) },
             { EventKind.Creature, (420f, 240f, 0.6f) },
-            { EventKind.HeroWave, (180f, 60f, 1.5f) },
+            { EventKind.HeroWave, (120f, 45f, 1.5f) },
             { EventKind.Weather, (480f, 300f, 0.9f) },
         };
         readonly Dictionary<EventKind, float> lastRun = new();
@@ -162,19 +162,13 @@ namespace TidyHero.World
             ambience.volume = ambienceVolume * Vol;
             ambience.Play();
 
-            // Course build: only the city ambience bed and distant street horns; no sky / street events.
-            StartCoroutine(StreetHorns());
-            BuildRooftops();
-            return;
-#pragma warning disable CS0162
+            // Course build: the city ambience bed, distant street horns and only the three outside events voiced by our own
+            // Foley (CourseEvents): the sky duel, the hero flyby and the hero knocking on the glass.
             StartCoroutine(Schedule());
             StartCoroutine(StreetHorns());
-            StartCoroutine(PrecomputeCreatureSides());
-            StartCoroutine(MakeExplosionClips());
             StartCoroutine(BattleAudioRoutine()); // battle voices + clips, then mixes them every frame
-            StartCoroutine(PreloadEventAssets()); // hero / Tripo / creature assets in the background (WorldEventDirector.Preload.cs)
+            StartCoroutine(PreloadEventAssets()); // hero / Tripo assets in the background (WorldEventDirector.Preload.cs)
             BuildRooftops();
-#pragma warning restore CS0162
         }
 
         void Update()
@@ -320,8 +314,13 @@ namespace TidyHero.World
             return false;
         }
 
+        /// <summary>Course build: the only events that run. Each is voiced by the team's own Foley recordings (OwnFoley): sword
+        /// clash / hits / bone crack / swings in the sky duel, a swing whoosh on the flyby, hits as knocks on the glass.</summary>
+        public static readonly EventKind[] CourseEvents = { EventKind.Battle, EventKind.Heroes, EventKind.HeroWave };
+
         bool Available(EventKind kind)
         {
+            if (System.Array.IndexOf(CourseEvents, kind) < 0) return false;
             (float cooldown, float earliest, float _) = Rules[kind];
             if (Time.timeSinceLevelLoad < earliest) return false;
             if (lastRun.TryGetValue(kind, out float t) && Time.time - t < cooldown) return false;

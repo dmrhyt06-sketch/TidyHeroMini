@@ -103,6 +103,8 @@ namespace TidyHero.Feedback
             if (item) ItemImpactSound.Arm(item, dropClip); // thud when it lands (trigger: Collision)
         }
 
+        float lastClang = -1f;
+
         void OnItemPlaced(RoomZone room, TidySpot spot, TidyItem item)
         {
             // Comic "tok-bloop-pling!": each quick placement in a row rings one note higher (a little tune),
@@ -117,7 +119,7 @@ namespace TidyHero.Feedback
             placeSfx.PlayOneShot(placeClips[step], 0.75f);
             Vector3 at = spot.Center;
             // Course build: metal on the rack, our own Foley (sword clash takes), 3D at the slot under the comic chord.
-            OwnFoley.PlayAt(OwnFoley.Pick(OwnFoley.RackClang), at, 0.55f, 0.07f, 1.5f);
+            if (Time.unscaledTime - lastClang > 0.07f) { lastClang = Time.unscaledTime; OwnFoley.PlayAt(OwnFoley.Pick(OwnFoley.RackClang), at, 0.55f, 0.07f, 1.5f); } // a mass fill (F10) rings once per 70 ms, not 250 times at once
             Burst(at, HeroInfo.Color(item.Definition.owner), 30);
             Burst(at, new Color(1f, 0.95f, 0.8f), 15);
             Confetti(at, 25);
