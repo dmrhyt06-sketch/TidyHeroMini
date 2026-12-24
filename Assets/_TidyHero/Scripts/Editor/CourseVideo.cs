@@ -32,7 +32,8 @@ namespace TidyHero.EditorTools
         const float Dt = 1f / Fps;
         static float Now => Time.frameCount * Dt;
         static MediaEncoder encoder;
-        static RenderTexture rt;
+        static RenderTexture rt, big;
+        static int ss = 1;
         static Texture2D frame;
         static Camera cam, uiCam;
         static FirstPersonController fpc;
@@ -125,18 +126,26 @@ namespace TidyHero.EditorTools
         static void StartRecording()
         {
             cam = Camera.main;
-            rt = new RenderTexture(W, H, 24, RenderTextureFormat.ARGB32) { name = "CourseVideo" };
+            // Supersampling (COURSE_VIDEO_SS=2): the camera renders at 2x and each video pixel is the average of 2x2 (bilinear
+            // blit at exactly half size): no stair-stepping or shimmer on thin racks, text and ink lines.
+            int.TryParse(System.Environment.GetEnvironmentVariable("COURSE_VIDEO_SS"), out ss);
+            ss = Mathf.Clamp(ss, 1, 2);
+            rt = new RenderTexture(W, H, 0, RenderTextureFormat.ARGB32) { name = "CourseVideo" };
             rt.Create();
-            cam.targetTexture = rt;
+            big = new RenderTexture(W * ss, H * ss, 24, RenderTextureFormat.ARGB32) { name = "CourseVideo SS", filterMode = FilterMode.Bilinear };
+            big.Create();
+            cam.targetTexture = big;
             uiCam = cam; // HUD canvases are drawn by the main camera just past its near plane (in front of held items)
             frame = new Texture2D(W, H, TextureFormat.RGBA32, false);
             ConvertCanvases();
 
             int rate = AudioSettings.outputSampleRate;
             channels = AudioSettings.speakerMode == AudioSpeakerMode.Mono ? 1 : 2;
-            var v = new VideoTrackAttributes
+            float.TryParse(System.Environment.GetEnvironmentVariable("COURSE_VIDEO_MBPS"), System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out float mbps);
+            if (mbps <= 0f) mbps = 5f;
+            var v = new VideoTrackEncoderAttributes(new H264EncoderAttributes { gopSize = 30, numConsecutiveBFrames = 2, profile = VideoEncodingProfile.H264High })
             {
-                frameRate = new MediaRational(Fps), width = W, height = H, includeAlpha = false, bitRateMode = VideoBitrateMode.Medium, // High = ~120 MB for 2 min: over GitHub's 100 MB file limit
+                frameRate = new MediaRational(Fps), width = W, height = H, includeAlpha = false, targetBitRate = (uint)(mbps * 1000000f),
             };
             var a = new AudioTrackAttributes { sampleRate = new MediaRational(rate), channelCount = (ushort)channels, language = "en" };
             if (System.IO.File.Exists(outPath)) System.IO.File.Delete(outPath);
@@ -145,6 +154,7 @@ namespace TidyHero.EditorTools
             AudioRenderer.Start();
             RenderPipelineManager.endContextRendering += OnRendered;
             recording = true;
+            Log($"supersampling x{ss}, H.264 High {mbps:F1} Mbit/s");
             Log($"recording {W}x{H} @ {Fps}, audio {rate} Hz x{channels}");
         }
 
@@ -174,6 +184,7 @@ namespace TidyHero.EditorTools
         {
             if (!recording || !cams.Contains(cam)) return;
             var prev = RenderTexture.active;
+            Graphics.Blit(big, rt);
             RenderTexture.active = rt;
             frame.ReadPixels(new Rect(0, 0, W, H), 0, 0, false);
             frame.Apply(false);

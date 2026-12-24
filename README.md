@@ -154,7 +154,7 @@ Every AudioSource in the game is sent to one of these groups in code with `GameA
 
 ## 8. Gameplay video
 
-2 min 23 s gameplay video: [`Video/TidyHeroMini_Gameplay.mp4`](Video/TidyHeroMini_Gameplay.mp4) (1920×1080, 30 fps, game audio, 93 MB).
+2 min 20 s gameplay video: [`Video/TidyHeroMini_Gameplay.mp4`](Video/TidyHeroMini_Gameplay.mp4) (1920×1080, 30 fps, game audio, 94 MB; rendered at 3840×2160 and scaled down for clean edges, kept under GitHub's 100 MB file limit).
 
 It shows one short shift: the elevator ride (muzak, floor ticks, bell, doors), the Great Hall on wood, a toss (swish, hit), tidying into the Armory on stone (place chord + rack clang, combo notes), the three outside events (knock on the glass, flyby, sky duel), the shop (UI ticks, purchase) and the finish (rack and room fanfares, end screen).
 It was recorded inside the Unity Editor by `Assets/_TidyHero/Scripts/Editor/CourseVideo.cs` (menu-free batch tool): an autopilot plays the shift with the real game systems, frames and the game's mixed audio are written at a fixed 30 fps so picture and sound stay in sync.
