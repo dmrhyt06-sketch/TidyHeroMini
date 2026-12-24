@@ -450,7 +450,9 @@ namespace TidyHero.Intro
             oneShots = cab.gameObject.AddComponent<AudioSource>();
             TidyHero.Audio.GameAudio.Route(oneShots, TidyHero.Audio.GameAudio.Bus.Sfx);
             oneShots.playOnAwake = false;
-            oneShots.spatialBlend = 0f;
+            oneShots.spatialBlend = 1f; // course build: bell and doors are world sounds (3D, mono) in the cab
+            oneShots.minDistance = 3f;
+            oneShots.dopplerLevel = 0f;
 
             music = cab.gameObject.AddComponent<AudioSource>();
             TidyHero.Audio.GameAudio.Route(music, TidyHero.Audio.GameAudio.Bus.Music);

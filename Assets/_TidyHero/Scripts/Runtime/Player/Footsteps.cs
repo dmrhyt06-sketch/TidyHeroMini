@@ -36,7 +36,10 @@ namespace TidyHero.Player
             source = gameObject.AddComponent<AudioSource>();
             GameAudio.Route(source, GameAudio.Bus.Sfx);
             source.playOnAwake = false;
-            source.spatialBlend = 0f;
+            source.spatialBlend = 1f; // 3D at the player's feet (world sound, mono)
+            source.minDistance = 2f;
+            source.maxDistance = 20f;
+            source.dopplerLevel = 0f;
 
             wood = Load("Wood", false);
             stone = Load("Stone", true);
