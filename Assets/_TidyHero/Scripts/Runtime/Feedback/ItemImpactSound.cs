@@ -52,10 +52,17 @@ namespace TidyHero.Feedback
             lastHit = Time.time;
             float k = Mathf.InverseLerp(MinSpeed, MaxSpeed, v);
             Vector3 p = c.contactCount > 0 ? c.GetContact(0).point : transform.position;
-            Play(p, Mathf.Lerp(0.15f, 0.7f, k) * GameAudio.Effects, Mathf.Lerp(1.15f, 0.85f, k) * Random.Range(0.94f, 1.06f));
+            // Our own Foley: hit takes; a hard landing (top quarter of the speed range) gets a crack take on top.
+            AudioClip own = OwnFoley.Pick(OwnFoley.ItemHit);
+            if (own)
+            {
+                Play(p, Mathf.Lerp(0.2f, 0.8f, k) * GameAudio.Effects, Mathf.Lerp(1.08f, 0.92f, k) * Random.Range(0.95f, 1.05f), own);
+                if (k > 0.75f) OwnFoley.PlayAt(OwnFoley.Pick(OwnFoley.ItemCrack), p, 0.5f * k, 0.05f, 1.2f);
+            }
+            else Play(p, Mathf.Lerp(0.15f, 0.7f, k) * GameAudio.Effects, Mathf.Lerp(1.15f, 0.85f, k) * Random.Range(0.94f, 1.06f), clip);
         }
 
-        static void Play(Vector3 p, float volume, float pitch)
+        static void Play(Vector3 p, float volume, float pitch, AudioClip take)
         {
             if (pool == null)
             {
@@ -83,7 +90,7 @@ namespace TidyHero.Feedback
             src.transform.position = p;
             src.pitch = pitch;
             src.volume = volume;
-            src.clip = clip;
+            src.clip = take;
             src.Play();
         }
     }

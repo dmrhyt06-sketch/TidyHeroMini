@@ -95,8 +95,12 @@ namespace TidyHero.Feedback
 
         void OnDropped(TidyItem item, TidySpot spot)
         {
-            if (!spot) Play(dropClip, 0.5f, Random.Range(0.9f, 1.1f));
-            if (!spot && item) ItemImpactSound.Arm(item, dropClip); // course build: thud when it lands (trigger: Collision)
+            if (spot) return;
+            // Course build: the toss is our own Foley (sword swing takes, 3D at the item); code drop sound as fallback.
+            AudioClip swish = OwnFoley.Pick(OwnFoley.ItemSwish);
+            if (swish && item) OwnFoley.PlayAt(swish, item.transform.position, 0.45f, 0.08f, 1.2f);
+            else Play(dropClip, 0.5f, Random.Range(0.9f, 1.1f));
+            if (item) ItemImpactSound.Arm(item, dropClip); // thud when it lands (trigger: Collision)
         }
 
         void OnItemPlaced(RoomZone room, TidySpot spot, TidyItem item)
@@ -112,6 +116,8 @@ namespace TidyHero.Feedback
             int step = combo < placeClips.Length ? combo : placeClips.Length - 2 + (combo % 2); // top: alternate the last two notes
             placeSfx.PlayOneShot(placeClips[step], 0.75f);
             Vector3 at = spot.Center;
+            // Course build: metal on the rack, our own Foley (sword clash takes), 3D at the slot under the comic chord.
+            OwnFoley.PlayAt(OwnFoley.Pick(OwnFoley.RackClang), at, 0.55f, 0.07f, 1.5f);
             Burst(at, HeroInfo.Color(item.Definition.owner), 30);
             Burst(at, new Color(1f, 0.95f, 0.8f), 15);
             Confetti(at, 25);
