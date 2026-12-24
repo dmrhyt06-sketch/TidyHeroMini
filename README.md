@@ -64,7 +64,8 @@ All keys can be rebound in the settings. A power works only after you buy it in 
 - **One level:** the elevator intro, the Great Hall (where the heap lands) and the Armory (10 racks, 50 item variants, 250 items).
 - **Closed rooms:** the Training Hall, the Lab, the Briefing Room, the Lounge and the WC are taped off ("Under maintenance").
 - **Systems kept:** pick up / carry / place, Hero Combo, credits and the upgrade shop with hero powers, album, saves (3 slots), settings, help tips.
-- **Cut for this project:** the companion dog and the city events (birds, sky ship, helicopter, weather, hero flyby, hall TV news). Only the city ambience and distant car horns remain.
+- **Outside events (three, voiced by our own Foley):** a hero flies up to the window and **knocks on the glass** (our hit takes), waves and swings away (our swing take); **heroes rush past** the tower (swing take as the whoosh); a **sky duel** between a hero and a villain over the city (our sword-clash takes on every clash and parry, hit takes on every blow, the bone-crack take on the final blow, swing takes on dodges and the knock-out). They start on their own every few minutes, picked by a scheduler (timer), on the side of the tower the player is looking at.
+- **Cut for this project:** the companion dog and the other city events (birds, sky ship, helicopter, weather, giant creature, hall TV news).
 - **Length:** about 15–25 minutes from the elevator to a full Armory.
 
 ## 6. Audio Vision
@@ -115,10 +116,10 @@ Every AudioSource in the game is sent to one of these groups in code with `GameA
 |---|-------|----------|---------|--------------|--------|-----|--------|
 | 1 | Footsteps, wood (`foley_footstep_wood_01–05`) | Foley | Movement | Every stride in the Great Hall; faster and louder when running. 3D | **Own recording** – Emir Kilik | Grounds the player | Implemented |
 | 2 | Footsteps, stone (`foley_footstep_stone_01–04`) | Foley | Movement · entering an area | Every stride in the Armory (the set switches when you walk in). 3D | **Own recording** – Emir Kilik | Tells the rooms apart | Implemented |
-| 3 | Rack clang (`foley_rack_clang_01–07`) | Foley | Interaction | An item is hung on its rack: metal rings at the slot, under the place chord. 3D | **Own recording** – Emir Kilik (sword clash) | Weight of real metal gear | Implemented |
-| 4 | Item hit (`foley_item_hit_01–07`) | Foley | Collision | A dropped / tossed item hits the floor or a wall; louder and lower when harder. 3D | **Own recording** – Demir Hayıt (hits) | Physical weight | Implemented |
-| 5 | Item crack (`foley_item_crack_01–05`) | Foley | Collision (hard) | Only on very hard landings, on top of the hit. 3D | **Own recording** – Demir Hayıt (bone crack) | Dynamics: rare and strong | Implemented |
-| 6 | Toss swish (`foley_item_swish_01–06`) | Foley | Key press (G) / interaction | Letting an item go away from a rack. 3D at the item | **Own recording** – Demir Hayıt (sword swing) | Movement of the throw | Implemented |
+| 3 | Rack clang (`foley_rack_clang_01–07`) | Foley | Interaction | An item is hung on its rack: metal rings at the slot, under the place chord. 3D. Also every clash and parry of the sky duel outside (far away, 3D) | **Own recording** – Emir Kilik (sword clash) | Weight of real metal gear | Implemented |
+| 4 | Item hit (`foley_item_hit_01–07`) | Foley | Collision | A dropped / tossed item hits the floor or a wall; louder and lower when harder. 3D. Also the hero knocking on the window and every blow in the sky duel | **Own recording** – Demir Hayıt (hits) | Physical weight | Implemented |
+| 5 | Item crack (`foley_item_crack_01–05`) | Foley | Collision (hard) | Only on very hard landings, on top of the hit. 3D. Also the final blow of the sky duel | **Own recording** – Demir Hayıt (bone crack) | Dynamics: rare and strong | Implemented |
+| 6 | Toss swish (`foley_item_swish_01–06`) | Foley | Key press (G) / interaction | Letting an item go away from a rack. 3D at the item. Also heroes rushing past the tower, dodges in the duel and the hero leaving the window | **Own recording** – Demir Hayıt (sword swing) | Movement of the throw | Implemented |
 | 7 | Item pick-up | SFX | Interaction | Click / E on an item. 2D | Procedural (AI-assisted code) – prompt: "a soft, short cartoon 'bloop' pick-up sound, a sine pluck with a quick upward pitch glide" | Confirms the grab | Implemented |
 | 8 | Place chord | SFX | Interaction | An item snaps into its slot. 2D | Procedural (AI-assisted code) – prompt: "a comic 'tok-bloop-pling' reward: a woodblock tok and a bright two-note bell" | The core reward | Implemented |
 | 9 | Combo notes | SFX | Game state | Each quick placement plays the next note of a scale; a falling tone when the combo ends. 2D | Procedural (AI-assisted code) – prompt: "rising pentatonic marimba notes for a combo counter, and a soft falling two-note 'combo lost'" | Turns a streak into a melody | Implemented |
@@ -140,8 +141,10 @@ Every AudioSource in the game is sent to one of these groups in code with `GameA
 | 25 | Elevator muzak | Music | Game state | During the elevator ride. 2D | Procedural (AI-assisted code) – prompt: "a light bossa-nova lift muzak loop" | Humour, cozy tone | Implemented |
 | 26 | Shift music | Music | Game state | From the doors opening to the end. 2D, stereo, 137 s loop | Procedural (AI-assisted code) – prompt: "a calm lo-fi track in F major, 84 BPM: felt piano, Rhodes chords, kalimba, warm bass, brushes" | Calm, steady mood | Implemented |
 | 27 | Title music | Music | Game state | Title screen. 2D, stereo | Procedural (AI-assisted code) – prompt: "a hopeful cartoon hero title theme, gentle and short" | First impression | Implemented |
+| 28 | Sky duel beams and blasts | SFX | Game state (event scheduler, timer) · distance | The duel outside: charge-ups, beam shots and hits, the final blast, under our own Foley; 3D far away with a low-pass | Procedural (AI-assisted code) – prompt: "cartoon energy-beam charge, shot and impact sounds for a far-away superhero fight, with a distance low-pass" | The scale of the fight | Implemented |
+| 29 | Hero flight whoosh / wind gust | SFX | Game state · distance | Heroes rushing past the tower; a hero arriving at and leaving the window. 3D, follows the hero | Procedural (AI-assisted code) – prompt: "a jet-like wind whoosh for a flying hero passing by, and a soft wind gust" | Movement in the sky | Implemented |
 
-**Totals:** 27 sounds · 6 own Foley recordings (34 takes) · 8 trigger types · all four categories (Ambience, Foley, SFX, UI) plus Music.
+**Totals:** 29 sounds · 6 own Foley recordings (34 takes) · 8 trigger types · all four categories (Ambience, Foley, SFX, UI) plus Music.
 
 ### Own recordings: how we made them
 
@@ -151,7 +154,10 @@ Every AudioSource in the game is sent to one of these groups in code with `GameA
 
 ## 8. Gameplay video
 
-2–3 minute gameplay video: `Video/TidyHeroMini_Gameplay.mp4` (zipped if too large).
+2 min 23 s gameplay video: [`Video/TidyHeroMini_Gameplay.mp4`](Video/TidyHeroMini_Gameplay.mp4) (1920×1080, 30 fps, game audio, 93 MB).
+
+It shows one short shift: the elevator ride (muzak, floor ticks, bell, doors), the Great Hall on wood, a toss (swish, hit), tidying into the Armory on stone (place chord + rack clang, combo notes), the three outside events (knock on the glass, flyby, sky duel), the shop (UI ticks, purchase) and the finish (rack and room fanfares, end screen).
+It was recorded inside the Unity Editor by `Assets/_TidyHero/Scripts/Editor/CourseVideo.cs` (menu-free batch tool): an autopilot plays the shift with the real game systems, frames and the game's mixed audio are written at a fixed 30 fps so picture and sound stay in sync.
 
 ## How to open and play
 
