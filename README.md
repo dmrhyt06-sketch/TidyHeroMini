@@ -115,7 +115,7 @@ Every AudioSource in the game is sent to one of these groups in code with `GameA
 |---|-------|----------|---------|--------------|--------|-----|--------|
 | 1 | Footsteps, wood (`foley_footstep_wood_01–05`) | Foley | Movement | Every stride in the Great Hall; faster and louder when running. 3D | **Own recording** – Emir Kilik | Grounds the player | Implemented |
 | 2 | Footsteps, stone (`foley_footstep_stone_01–04`) | Foley | Movement · entering an area | Every stride in the Armory (the set switches when you walk in). 3D | **Own recording** – Emir Kilik | Tells the rooms apart | Implemented |
-| 3 | Rack clang (`foley_rack_clang_01–07`) | Foley | Interaction | An item is hung on its rack: metal rings at the slot, under the place chord. 3D | **Own recording** – Demir Hayıt (sword clash) | Weight of real metal gear | Implemented |
+| 3 | Rack clang (`foley_rack_clang_01–07`) | Foley | Interaction | An item is hung on its rack: metal rings at the slot, under the place chord. 3D | **Own recording** – Emir Kilik (sword clash) | Weight of real metal gear | Implemented |
 | 4 | Item hit (`foley_item_hit_01–07`) | Foley | Collision | A dropped / tossed item hits the floor or a wall; louder and lower when harder. 3D | **Own recording** – Demir Hayıt (hits) | Physical weight | Implemented |
 | 5 | Item crack (`foley_item_crack_01–05`) | Foley | Collision (hard) | Only on very hard landings, on top of the hit. 3D | **Own recording** – Demir Hayıt (bone crack) | Dynamics: rare and strong | Implemented |
 | 6 | Toss swish (`foley_item_swish_01–06`) | Foley | Key press (G) / interaction | Letting an item go away from a rack. 3D at the item | **Own recording** – Demir Hayıt (sword swing) | Movement of the throw | Implemented |
@@ -164,8 +164,8 @@ Every AudioSource in the game is sent to one of these groups in code with `GameA
 
 | Asset | Author | Link | Licence |
 |-------|--------|------|---------|
-| Own Foley recordings: footsteps (wood, stone) | Emir Kilik | — | Our own recordings |
-| Own Foley recordings: rack clang, item hit, item crack, toss swish | Demir Hayıt | — | Our own recordings |
+| Own Foley recordings: footsteps (wood, stone), rack clang | Emir Kilik | — | Our own recordings |
+| Own Foley recordings: item hit, item crack, toss swish | Demir Hayıt | — | Our own recordings |
 | All other sounds and the music (synthesised at runtime, `Scripts/Runtime/Audio/`) | The team, code written with Claude (Anthropic AI); prompts in the sound list | https://claude.ai | Our own code |
 | Game code and scene builder | The team, written with Claude (Anthropic AI) | https://claude.ai | Our own code |
 | Furniture, racks, items, architecture (OpenSCAD sources in `Modeling/OpenSCAD`) | The team, with Claude | — | Our own models |
