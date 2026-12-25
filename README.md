@@ -87,8 +87,8 @@ Every sound should make tidying feel good and should tell the player something w
 |-------|----------------|-----------------|
 | Master | — | everything |
 | Music | `MusicVol` | shift music, title music, elevator muzak |
-| SFX | `SFXVol` | all Foley, item and reward SFX, combo, powers, shop, UI, elevator bell and doors |
-| Ambience | `AmbienceVol` | city bed, distant horns, elevator hum |
+| SFX | `SFXVol` | all our own Foley (also when it plays in the outside events), item and reward SFX, combo, powers, shop, UI, elevator bell and doors |
+| Ambience | `AmbienceVol` | city bed, distant horns, elevator hum, and the outside events' synthesised sounds (sky duel beams and blasts, hero flight whoosh and wind) |
 
 Every AudioSource in the game is sent to one of these groups in code with `GameAudio.Route(source, Bus)` (`Scripts/Runtime/Audio/GameAudio.cs`), right where the source is created.
 
