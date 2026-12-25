@@ -6,8 +6,8 @@ A cozy first-person game: you tidy up the messy top floor of a superhero team's 
 
 | Name | Student No | GitHub | Role |
 |------|------------|--------|------|
-| Demir Hayıt | 240404016 | [dmrhyt06-sketch](https://github.com/dmrhyt06-sketch) | Sound design & recording |
-| Emir Kilik | 240404205 | [MagarasGamelock](https://github.com/MagarasGamelock) | Unity integration |
+| Demir Hayıt | 240404016 | [dmrhyt06-sketch](https://github.com/dmrhyt06-sketch) | Unity integration |
+| Emir Kilik | 240404205 | [MagarasGamelock](https://github.com/MagarasGamelock) | Sound design & recording |
 
 Both members share the level and gameplay design.
 
